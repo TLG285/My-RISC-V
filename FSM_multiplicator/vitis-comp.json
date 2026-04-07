@@ -1,0 +1,12 @@
+{
+  "name": "FSM_multiplicator",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "FSM_multiplicator"
+  },
+  "template": "empty_hls_component"
+}

@@ -1,0 +1,6 @@
+<pragmas>
+<pragma file="multiplier.cpp" line="16" pragmaType="interface" parentfunction="fsm_multiplier" mode="ap_ctrl_hs" port="return" name=""/>
+<pragma file="multiplier.cpp" line="17" pragmaType="interface" parentfunction="fsm_multiplier" mode="ap_vld" port="res" name="" register="0"/>
+<pragma file="multiplier.cpp" line="41" pragmaType="bind_op" parentfunction="fsm_multiplier" op="12" impl="3" latency="-1"/>
+<pragma file="multiplier.cpp" line="41" pragmaType="bind_op" parentfunction="fsm_multiplier" op="12" impl="3" latency="-1"/>
+</pragmas>

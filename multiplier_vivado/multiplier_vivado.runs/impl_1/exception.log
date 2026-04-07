@@ -1,0 +1,4 @@
+ERROR: Exception caught trying to open file W:\An3_S1\APM\TEMA2\multiplier_vivado\multiplier_vivado.runs\impl_1/runme.log
+	Exception name: Error
+	Exception error code: 70
+	Exception message: Permission denied

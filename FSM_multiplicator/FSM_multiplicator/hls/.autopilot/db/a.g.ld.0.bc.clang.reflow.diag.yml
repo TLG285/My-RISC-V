@@ -1,0 +1,11 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_fsm_multiplier_ir
+Args:            
+  - Callee:          'fsm_multiplier(float, float, float*)'
+    DebugLoc:        { File: multiplier.cpp, Line: 14, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_fsm_multiplier_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...

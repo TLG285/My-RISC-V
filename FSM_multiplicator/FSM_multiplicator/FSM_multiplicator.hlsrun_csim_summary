@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\FSM_multiplicator.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/21/26 15:48:45",
+ "timestampMillis": "1769003325146",
+ "buildStep": {
+  "cmdId": "e3fea012-e5d0-44eb-a949-2a52e02f7fe1",
+  "name": "vitis-run",
+  "logFile": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\logs\\FSM_multiplicator.steps.log",
+  "commandLine": "C:/Xilinx/Vivado/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config W:\\An3_S1\\APM\\TEMA2\\FSM_multiplicator\\hls_config.cfg --work_dir FSM_multiplicator ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "W:\\An3_S1\\APM\\TEMA2\\FSM_multiplicator\\hls_config.cfg",
+   "--work_dir",
+   "FSM_multiplicator"
+  ],
+  "iniFiles": [],
+  "cwd": "W:\\An3_S1\\APM\\TEMA2\\FSM_multiplicator"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/21/26 15:48:45",
+ "timestampMillis": "1769003325146",
+ "status": {
+  "cmdId": "e3fea012-e5d0-44eb-a949-2a52e02f7fe1",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/21/26 15:48:48",
+ "timestampMillis": "1769003328150",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "fsm_multiplier",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\multiplier.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/21/26 15:48:48",
+ "timestampMillis": "1769003328151",
+ "buildStep": {
+  "cmdId": "0d9fa939-1579-410f-b02c-43192e1e767c",
+  "name": "",
+  "logFile": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "W:\\An3_S1\\APM\\TEMA2\\FSM_multiplicator"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/21/26 15:48:48",
+ "timestampMillis": "1769003328151",
+ "status": {
+  "cmdId": "0d9fa939-1579-410f-b02c-43192e1e767c",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/21/26 15:48:55",
+ "timestampMillis": "1769003335228",
+ "status": {
+  "cmdId": "0d9fa939-1579-410f-b02c-43192e1e767c",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/21/26 15:48:55",
+ "timestampMillis": "1769003335310",
+ "status": {
+  "cmdId": "e3fea012-e5d0-44eb-a949-2a52e02f7fe1",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:48:55",
+ "timestampMillis": "1769003335311",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:48:55",
+ "timestampMillis": "1769003335311",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

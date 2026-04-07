@@ -1,0 +1,226 @@
+<ENTRY>
+{
+ "thisFile": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\FSM_multiplicator.hlsrun_cosim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/21/26 15:52:03",
+ "timestampMillis": "1769003523659",
+ "buildStep": {
+  "cmdId": "5db239a3-27bf-4425-83d2-fdeadbd6c943",
+  "name": "vitis-run",
+  "logFile": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\logs\\FSM_multiplicator.steps.log",
+  "commandLine": "C:/Xilinx/Vivado/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --cosim --config W:\\An3_S1\\APM\\TEMA2\\FSM_multiplicator\\hls_config.cfg --work_dir FSM_multiplicator ",
+  "args": [
+   "--mode",
+   "hls",
+   "--cosim",
+   "--config",
+   "W:\\An3_S1\\APM\\TEMA2\\FSM_multiplicator\\hls_config.cfg",
+   "--work_dir",
+   "FSM_multiplicator"
+  ],
+  "iniFiles": [],
+  "cwd": "W:\\An3_S1\\APM\\TEMA2\\FSM_multiplicator"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/21/26 15:52:03",
+ "timestampMillis": "1769003523659",
+ "status": {
+  "cmdId": "5db239a3-27bf-4425-83d2-fdeadbd6c943",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/21/26 15:52:06",
+ "timestampMillis": "1769003526994",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_RTL_COSIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "fsm_multiplier",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\multiplier.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/21/26 15:52:06",
+ "timestampMillis": "1769003526996",
+ "buildStep": {
+  "cmdId": "60b83c1f-5c2b-4bf1-a2a2-4337fa9b307b",
+  "name": "",
+  "logFile": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "W:\\An3_S1\\APM\\TEMA2\\FSM_multiplicator"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/21/26 15:52:06",
+ "timestampMillis": "1769003526996",
+ "status": {
+  "cmdId": "60b83c1f-5c2b-4bf1-a2a2-4337fa9b307b",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:52:06",
+ "timestampMillis": "1769003526996",
+ "report": {
+  "path": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\hls\\sim\\report\\fsm_multiplier_cosim.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_COSIMULATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:52:06",
+ "timestampMillis": "1769003526997",
+ "report": {
+  "path": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:52:06",
+ "timestampMillis": "1769003526997",
+ "report": {
+  "path": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH_COSIM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:52:06",
+ "timestampMillis": "1769003526997",
+ "report": {
+  "path": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_TIMELINE_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:52:06",
+ "timestampMillis": "1769003526998",
+ "report": {
+  "path": "W:/An3_S1\\APM\\TEMA2\\FSM_multiplicator\\FSM_multiplicator\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_WAVE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/21/26 15:52:38",
+ "timestampMillis": "1769003558504",
+ "status": {
+  "cmdId": "60b83c1f-5c2b-4bf1-a2a2-4337fa9b307b",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/21/26 15:52:38",
+ "timestampMillis": "1769003558593",
+ "status": {
+  "cmdId": "5db239a3-27bf-4425-83d2-fdeadbd6c943",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:52:38",
+ "timestampMillis": "1769003558594",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/21/26 15:52:38",
+ "timestampMillis": "1769003558594",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../multiplier_vivado.gen/sources_1/bd/design_1/ipshared/515a/hdl/verilog/fsm_multiplier_mul_24ns_24ns_48_1_1.v" \
+"../../../../multiplier_vivado.gen/sources_1/bd/design_1/ipshared/515a/hdl/verilog/fsm_multiplier.v" \
+"../../../../multiplier_vivado.ip_user_files/bd/design_1/ip/design_1_fsm_multiplier_0_0/sim/design_1_fsm_multiplier_0_0.v" \
+"../../../../multiplier_vivado.ip_user_files/bd/design_1/ip/design_1_vio_0_0/sim/design_1_vio_0_0.v" \
+"../../../../multiplier_vivado.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_0/sim/design_1_xlconstant_0_0.v" \
+"../../../../multiplier_vivado.ip_user_files/bd/design_1/sim/design_1.v" \
+"../../../../multiplier_vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

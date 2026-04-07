@@ -1,0 +1,49 @@
+  **** HLS Build v2024.2 5238294
+INFO: [HLS 200-2005] Using work_dir W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator 
+INFO: [HLS 200-1611] Setting target device to 'xc7a100t-csg324-1'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=multiplier.cpp' from W:/An3_S1/APM/TEMA2/FSM_multiplicator/hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'W:/An3_S1/APM/TEMA2/FSM_multiplicator/multiplier.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=testbench.cpp' from W:/An3_S1/APM/TEMA2/FSM_multiplicator/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding test bench file 'W:/An3_S1/APM/TEMA2/FSM_multiplicator/testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.top=fsm_multiplier' from W:/An3_S1/APM/TEMA2/FSM_multiplicator/hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from W:/An3_S1/APM/TEMA2/FSM_multiplicator/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xc7a100tcsg324-1' from W:/An3_S1/APM/TEMA2/FSM_multiplicator/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from W:/An3_S1/APM/TEMA2/FSM_multiplicator/hls_config.cfg(5)
+INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
+WARNING: C:/Xilinx/Vivado/Vivado/2024.2/tps/win64/jre11.0.16_1 does not exist.
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sat Jan  3 13:32:55 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/hls_data.json outdir=W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/impl/ip srcdir=W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls sort_interfaces_ports=false
+INFO: Copied 1 ipmisc file(s) to W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/impl/ip/misc
+INFO: Copied 2 verilog file(s) to W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/impl/ip/hdl/verilog
+INFO: Copied 2 vhdl file(s) to W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/impl/ip/hdl/vhdl
+INFO: Import ports from HDL: W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/impl/ip/hdl/vhdl/fsm_multiplier.vhd (fsm_multiplier)
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst
+INFO: Add data interface a
+INFO: Add data interface b
+INFO: Add data interface res
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/Vivado/2024.2/data/ip'.
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/impl/ip/component.xml
+INFO: Created IP archive W:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/impl/ip/xilinx_com_hls_fsm_multiplier_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Sat Jan  3 13:32:59 2026...
+INFO: [HLS 200-802] Generated output file FSM_multiplicator/fsm_multiplier.zip
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 7.121 seconds; peak allocated memory: 203.980 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 11s

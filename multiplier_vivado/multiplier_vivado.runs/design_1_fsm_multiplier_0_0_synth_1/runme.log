@@ -1,0 +1,290 @@
+
+*** Running vivado
+    with args -log design_1_fsm_multiplier_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_fsm_multiplier_0_0.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Sat Jan  3 13:50:20 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_fsm_multiplier_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'w:/An3_S1/APM/TEMA2/FSM_multiplicator/FSM_multiplicator/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/Vivado/2024.2/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_fsm_multiplier_0_0
+Command: synth_design -top design_1_fsm_multiplier_0_0 -part xc7a100tcsg324-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 7764
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1013.750 ; gain = 468.723
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_fsm_multiplier_0_0' [w:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ip/design_1_fsm_multiplier_0_0/synth/design_1_fsm_multiplier_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'fsm_multiplier' [w:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ipshared/515a/hdl/verilog/fsm_multiplier.v:9]
+INFO: [Synth 8-6157] synthesizing module 'fsm_multiplier_mul_24ns_24ns_48_1_1' [w:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ipshared/515a/hdl/verilog/fsm_multiplier_mul_24ns_24ns_48_1_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'fsm_multiplier_mul_24ns_24ns_48_1_1' (0#1) [w:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ipshared/515a/hdl/verilog/fsm_multiplier_mul_24ns_24ns_48_1_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'fsm_multiplier' (0#1) [w:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ipshared/515a/hdl/verilog/fsm_multiplier.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_fsm_multiplier_0_0' (0#1) [w:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ip/design_1_fsm_multiplier_0_0/synth/design_1_fsm_multiplier_0_0.v:53]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1120.055 ; gain = 575.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1120.055 ; gain = 575.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 1120.055 ; gain = 575.027
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1120.055 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [w:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ip/design_1_fsm_multiplier_0_0/constraints/fsm_multiplier_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [w:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ip/design_1_fsm_multiplier_0_0/constraints/fsm_multiplier_ooc.xdc] for cell 'inst'
+Parsing XDC File [W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.runs/design_1_fsm_multiplier_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.runs/design_1_fsm_multiplier_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1209.301 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 1210.453 ; gain = 1.152
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:14 . Memory (MB): peak = 1210.453 ; gain = 665.426
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:14 . Memory (MB): peak = 1210.453 ; gain = 665.426
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.runs/design_1_fsm_multiplier_0_0_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:14 . Memory (MB): peak = 1210.453 ; gain = 665.426
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:14 . Memory (MB): peak = 1210.453 ; gain = 665.426
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   11 Bit       Adders := 1     
+	   3 Input   10 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               48 Bit    Registers := 2     
+	               24 Bit    Registers := 2     
+	               10 Bit    Registers := 2     
+	                8 Bit    Registers := 3     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input   48 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 6     
+	   2 Input    8 Bit        Muxes := 5     
+	   2 Input    3 Bit        Muxes := 5     
+	   5 Input    3 Bit        Muxes := 1     
+	   3 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP mul_24ns_24ns_48_1_1_U1/tmp_product, operation Mode is: A2*B2.
+DSP Report: register mul_24ns_24ns_48_1_1_U1/tmp_product is absorbed into DSP mul_24ns_24ns_48_1_1_U1/tmp_product.
+DSP Report: register mul_24ns_24ns_48_1_1_U1/tmp_product is absorbed into DSP mul_24ns_24ns_48_1_1_U1/tmp_product.
+DSP Report: operator mul_24ns_24ns_48_1_1_U1/tmp_product is absorbed into DSP mul_24ns_24ns_48_1_1_U1/tmp_product.
+DSP Report: operator mul_24ns_24ns_48_1_1_U1/tmp_product is absorbed into DSP mul_24ns_24ns_48_1_1_U1/tmp_product.
+DSP Report: Generating DSP mul_24ns_24ns_48_1_1_U1/tmp_product, operation Mode is: (PCIN>>17)+A2*B2.
+DSP Report: register mb_reg is absorbed into DSP mul_24ns_24ns_48_1_1_U1/tmp_product.
+DSP Report: register mul_24ns_24ns_48_1_1_U1/tmp_product is absorbed into DSP mul_24ns_24ns_48_1_1_U1/tmp_product.
+DSP Report: operator mul_24ns_24ns_48_1_1_U1/tmp_product is absorbed into DSP mul_24ns_24ns_48_1_1_U1/tmp_product.
+DSP Report: operator mul_24ns_24ns_48_1_1_U1/tmp_product is absorbed into DSP mul_24ns_24ns_48_1_1_U1/tmp_product.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:16 . Memory (MB): peak = 1210.453 ; gain = 665.426
+---------------------------------------------------------------------------------
+ Sort Area is  mul_24ns_24ns_48_1_1_U1/tmp_product_0 : 0 0 : 3489 4870 : Used 1 time 100
+ Sort Area is  mul_24ns_24ns_48_1_1_U1/tmp_product_0 : 0 1 : 1381 4870 : Used 1 time 100
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++---------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name    | DSP Mapping      | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|fsm_multiplier | A2*B2            | 25     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fsm_multiplier | (PCIN>>17)+A2*B2 | 25     | 8      | -      | -      | 31     | 1    | 1    | -    | -    | -     | 0    | 0    | 
++---------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:25 . Memory (MB): peak = 1353.121 ; gain = 808.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:25 . Memory (MB): peak = 1353.738 ; gain = 808.711
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:25 . Memory (MB): peak = 1372.848 ; gain = 827.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 1579.980 ; gain = 1034.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 1579.980 ; gain = 1034.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 1579.980 ; gain = 1034.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 1579.980 ; gain = 1034.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 1579.980 ; gain = 1034.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 1579.980 ; gain = 1034.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++---------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name    | DSP Mapping      | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|fsm_multiplier | A'*B'            | 24     | 17     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|fsm_multiplier | (PCIN>>17+A*B')' | 0      | 7      | -      | -      | 31     | 0    | 1    | -    | -    | -     | 0    | 1    | 
++---------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |CARRY4  |     3|
+|2     |DSP48E1 |     2|
+|4     |LUT1    |     1|
+|5     |LUT2    |    11|
+|6     |LUT3    |    29|
+|7     |LUT4    |    19|
+|8     |LUT5    |    18|
+|9     |LUT6    |    16|
+|10    |FDRE    |    67|
+|11    |FDSE    |    16|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 1579.980 ; gain = 1034.953
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:26 . Memory (MB): peak = 1579.980 ; gain = 944.555
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 1579.980 ; gain = 1034.953
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1580.754 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1582.160 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: b81bc9ca
+INFO: [Common 17-83] Releasing license: Synthesis
+29 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:32 . Memory (MB): peak = 1582.160 ; gain = 1240.188
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1582.160 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.runs/design_1_fsm_multiplier_0_0_synth_1/design_1_fsm_multiplier_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_fsm_multiplier_0_0, cache-ID = edf85757f989f79b
+INFO: [Coretcl 2-1174] Renamed 2 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1582.160 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.runs/design_1_fsm_multiplier_0_0_synth_1/design_1_fsm_multiplier_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_fsm_multiplier_0_0_utilization_synth.rpt -pb design_1_fsm_multiplier_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Jan  3 13:50:56 2026...

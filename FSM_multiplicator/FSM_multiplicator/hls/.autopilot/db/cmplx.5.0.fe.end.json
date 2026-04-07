@@ -1,0 +1,17 @@
+{
+    "0": {
+        "name": "fsm_multiplier",
+        "file": "multiplier.cpp",
+        "fileloc": "14",
+        "instructions": "93",
+        "total_instructions": "93",
+        "calls": "",
+        "basicblocks": "11",
+        "loads": {
+            "G": "10"
+        },
+        "stores": {
+            "G": "15"
+        }
+    }
+}

@@ -1,0 +1,212 @@
+
+
+================================================================
+== Vitis HLS Report for 'fsm_multiplier'
+================================================================
+* Date:           Wed Jan 21 15:51:00 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        FSM_multiplicator
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: artix7
+* Target device:  xc7a100t-csg324-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  6.817 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min    |    max    | min | max |   Type  |
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |        1|        1|  10.000 ns|  10.000 ns|    2|    2|       no|
+    +---------+---------+-----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 2
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 6.69>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%spectopmodule_ln14 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_3" [multiplier.cpp:14]   --->   Operation 3 'spectopmodule' 'spectopmodule_ln14' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%specinterface_ln14 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_4, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0" [multiplier.cpp:14]   --->   Operation 4 'specinterface' 'specinterface_ln14' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %a"   --->   Operation 5 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %a, void @empty_0, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %b"   --->   Operation 7 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %b, void @empty_0, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %res"   --->   Operation 9 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %res, void @empty_2, i32 4294967295, i32 4294967295, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%b_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %b" [multiplier.cpp:14]   --->   Operation 11 'read' 'b_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%a_read = read i32 @_ssdm_op_Read.ap_auto.float, i32 %a" [multiplier.cpp:14]   --->   Operation 12 'read' 'a_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%stare_curenta_load = load i3 %stare_curenta" [multiplier.cpp:43]   --->   Operation 13 'load' 'stare_curenta_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%exp_final_load = load i10 %exp_final" [multiplier.cpp:97]   --->   Operation 14 'load' 'exp_final_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%sext_ln95 = sext i10 %exp_final_load" [multiplier.cpp:95]   --->   Operation 15 'sext' 'sext_ln95' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%produs_mantise_load = load i48 %produs_mantise" [multiplier.cpp:95]   --->   Operation 16 'load' 'produs_mantise_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (1.68ns)   --->   "%switch_ln43 = switch i3 %stare_curenta_load, void %sw.bb, i3 4, void %sw.bb45, i3 1, void %sw.bb1, i3 2, void %fpga_resource_hint.sw.bb23.1, i3 3, void %sw.bb32" [multiplier.cpp:43]   --->   Operation 17 'switch' 'switch_ln43' <Predicate = true> <Delay = 1.68>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%tmp_2 = bitselect i1 @_ssdm_op_BitSelect.i1.i48.i32, i48 %produs_mantise_load, i32 47" [multiplier.cpp:95]   --->   Operation 18 'bitselect' 'tmp_2' <Predicate = (stare_curenta_load == 3)> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (1.61ns)   --->   "%br_ln95 = br i1 %tmp_2, void %if.end36, void %if.then34" [multiplier.cpp:95]   --->   Operation 19 'br' 'br_ln95' <Predicate = (stare_curenta_load == 3)> <Delay = 1.61>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%lshr_ln = partselect i47 @_ssdm_op_PartSelect.i47.i48.i32.i32, i48 %produs_mantise_load, i32 1, i32 47" [multiplier.cpp:96]   --->   Operation 20 'partselect' 'lshr_ln' <Predicate = (stare_curenta_load == 3 & tmp_2)> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%zext_ln96 = zext i47 %lshr_ln" [multiplier.cpp:96]   --->   Operation 21 'zext' 'zext_ln96' <Predicate = (stare_curenta_load == 3 & tmp_2)> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (1.61ns)   --->   "%store_ln96 = store i48 %zext_ln96, i48 %produs_mantise" [multiplier.cpp:96]   --->   Operation 22 'store' 'store_ln96' <Predicate = (stare_curenta_load == 3 & tmp_2)> <Delay = 1.61>
+ST_1 : Operation 23 [1/1] (2.12ns)   --->   "%add_ln97 = add i11 %sext_ln95, i11 1" [multiplier.cpp:97]   --->   Operation 23 'add' 'add_ln97' <Predicate = (stare_curenta_load == 3 & tmp_2)> <Delay = 2.12> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.12> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 24 [1/1] (1.61ns)   --->   "%br_ln98 = br void %if.end36" [multiplier.cpp:98]   --->   Operation 24 'br' 'br_ln98' <Predicate = (stare_curenta_load == 3 & tmp_2)> <Delay = 1.61>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%exp_final_loc_0 = phi i11 %sext_ln95, void %sw.bb32, i11 %add_ln97, void %if.then34" [multiplier.cpp:95]   --->   Operation 25 'phi' 'exp_final_loc_0' <Predicate = (stare_curenta_load == 3)> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%trunc_ln100 = trunc i11 %exp_final_loc_0" [multiplier.cpp:100]   --->   Operation 26 'trunc' 'trunc_ln100' <Predicate = (stare_curenta_load == 3)> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (2.12ns)   --->   "%icmp_ln100 = icmp_ugt  i11 %exp_final_loc_0, i11 254" [multiplier.cpp:100]   --->   Operation 27 'icmp' 'icmp_ln100' <Predicate = (stare_curenta_load == 3)> <Delay = 2.12> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.12> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%ma_load = load i24 %ma" [multiplier.cpp:86]   --->   Operation 28 'load' 'ma_load' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%zext_ln86 = zext i24 %ma_load" [multiplier.cpp:86]   --->   Operation 29 'zext' 'zext_ln86' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%mb_load = load i24 %mb" [multiplier.cpp:86]   --->   Operation 30 'load' 'mb_load' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%zext_ln86_1 = zext i24 %mb_load" [multiplier.cpp:86]   --->   Operation 31 'zext' 'zext_ln86_1' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (6.69ns)   --->   "%mul_ln86 = mul i48 %zext_ln86_1, i48 %zext_ln86" [multiplier.cpp:86]   --->   Operation 32 'mul' 'mul_ln86' <Predicate = (stare_curenta_load == 2)> <Delay = 6.69> <CoreInst = "Mul_DSP">   --->   Core 5 'Mul_DSP' <Latency = 0> <II = 1> <Delay = 6.69> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%specfucore_ln41 = specfucore void @_ssdm_op_SpecFUCore, i48 %mul_ln86, i64 12, i64 3, i64 18446744073709551615" [multiplier.cpp:41]   --->   Operation 33 'specfucore' 'specfucore_ln41' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%bitcast_ln56 = bitcast i32 %a_read" [multiplier.cpp:56]   --->   Operation 34 'bitcast' 'bitcast_ln56' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%tmp = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %bitcast_ln56, i32 31" [multiplier.cpp:56]   --->   Operation 35 'bitselect' 'tmp' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln56 = store i1 %tmp, i1 %sa" [multiplier.cpp:56]   --->   Operation 36 'store' 'store_ln56' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%bitcast_ln57 = bitcast i32 %b_read" [multiplier.cpp:57]   --->   Operation 37 'bitcast' 'bitcast_ln57' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%tmp_1 = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %bitcast_ln57, i32 31" [multiplier.cpp:57]   --->   Operation 38 'bitselect' 'tmp_1' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%store_ln57 = store i1 %tmp_1, i1 %sb" [multiplier.cpp:57]   --->   Operation 39 'store' 'store_ln57' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %bitcast_ln56, i32 23, i32 30" [multiplier.cpp:60]   --->   Operation 40 'partselect' 'trunc_ln' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%store_ln60 = store i8 %trunc_ln, i8 %ea" [multiplier.cpp:60]   --->   Operation 41 'store' 'store_ln60' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%trunc_ln1 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %bitcast_ln57, i32 23, i32 30" [multiplier.cpp:61]   --->   Operation 42 'partselect' 'trunc_ln1' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%store_ln61 = store i8 %trunc_ln1, i8 %eb" [multiplier.cpp:61]   --->   Operation 43 'store' 'store_ln61' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%trunc_ln65 = trunc i32 %bitcast_ln56" [multiplier.cpp:65]   --->   Operation 44 'trunc' 'trunc_ln65' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%or_ln1 = bitconcatenate i24 @_ssdm_op_BitConcatenate.i24.i1.i23, i1 1, i23 %trunc_ln65" [multiplier.cpp:65]   --->   Operation 45 'bitconcatenate' 'or_ln1' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 46 [1/1] (0.00ns)   --->   "%store_ln65 = store i24 %or_ln1, i24 %ma" [multiplier.cpp:65]   --->   Operation 46 'store' 'store_ln65' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 47 [1/1] (0.00ns)   --->   "%trunc_ln66 = trunc i32 %bitcast_ln57" [multiplier.cpp:66]   --->   Operation 47 'trunc' 'trunc_ln66' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 48 [1/1] (0.00ns)   --->   "%or_ln2 = bitconcatenate i24 @_ssdm_op_BitConcatenate.i24.i1.i23, i1 1, i23 %trunc_ln66" [multiplier.cpp:66]   --->   Operation 48 'bitconcatenate' 'or_ln2' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 49 [1/1] (0.00ns)   --->   "%store_ln66 = store i24 %or_ln2, i24 %mb" [multiplier.cpp:66]   --->   Operation 49 'store' 'store_ln66' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00>
+ST_1 : Operation 50 [1/1] (2.11ns)   --->   "%icmp_ln69 = icmp_eq  i8 %trunc_ln, i8 0" [multiplier.cpp:69]   --->   Operation 50 'icmp' 'icmp_ln69' <Predicate = (stare_curenta_load == 1)> <Delay = 2.11> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.11> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 51 [1/1] (2.11ns)   --->   "%icmp_ln69_1 = icmp_eq  i8 %trunc_ln1, i8 0" [multiplier.cpp:69]   --->   Operation 51 'icmp' 'icmp_ln69_1' <Predicate = (stare_curenta_load == 1)> <Delay = 2.11> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.11> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 52 [1/1] (0.00ns) (grouped into LUT with out node select_ln69)   --->   "%or_ln69 = or i1 %icmp_ln69, i1 %icmp_ln69_1" [multiplier.cpp:69]   --->   Operation 52 'or' 'or_ln69' <Predicate = (stare_curenta_load == 1)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 53 [1/1] (0.98ns) (out node of the LUT)   --->   "%select_ln69 = select i1 %or_ln69, i3 4, i3 2" [multiplier.cpp:69]   --->   Operation 53 'select' 'select_ln69' <Predicate = (stare_curenta_load == 1)> <Delay = 0.98> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.98> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 54 [1/1] (1.70ns)   --->   "%store_ln69 = store i3 %select_ln69, i3 %stare_curenta" [multiplier.cpp:69]   --->   Operation 54 'store' 'store_ln69' <Predicate = (stare_curenta_load == 1)> <Delay = 1.70>
+ST_1 : Operation 55 [1/1] (1.64ns)   --->   "%br_ln76 = br void %sw.epilog" [multiplier.cpp:76]   --->   Operation 55 'br' 'br_ln76' <Predicate = (stare_curenta_load == 1)> <Delay = 1.64>
+ST_1 : Operation 56 [1/1] (0.00ns)   --->   "%mantisa_finala = partselect i23 @_ssdm_op_PartSelect.i23.i48.i32.i32, i48 %produs_mantise_load, i32 23, i32 45" [multiplier.cpp:110]   --->   Operation 56 'partselect' 'mantisa_finala' <Predicate = (stare_curenta_load == 4)> <Delay = 0.00>
+ST_1 : Operation 57 [1/1] (0.00ns)   --->   "%semn_final_load = load i1 %semn_final" [multiplier.cpp:113]   --->   Operation 57 'load' 'semn_final_load' <Predicate = (stare_curenta_load == 4)> <Delay = 0.00>
+ST_1 : Operation 58 [1/1] (0.00ns)   --->   "%trunc_ln115 = trunc i10 %exp_final_load" [multiplier.cpp:115]   --->   Operation 58 'trunc' 'trunc_ln115' <Predicate = (stare_curenta_load == 4)> <Delay = 0.00>
+ST_1 : Operation 59 [1/1] (0.00ns)   --->   "%or_ln = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i1.i8.i23, i1 %semn_final_load, i8 %trunc_ln115, i23 %mantisa_finala" [multiplier.cpp:115]   --->   Operation 59 'bitconcatenate' 'or_ln' <Predicate = (stare_curenta_load == 4)> <Delay = 0.00>
+ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%write_ln117 = write void @_ssdm_op_Write.ap_vld.i32P0A, i32 %res, i32 %or_ln" [multiplier.cpp:117]   --->   Operation 60 'write' 'write_ln117' <Predicate = (stare_curenta_load == 4)> <Delay = 0.00>
+ST_1 : Operation 61 [1/1] (1.70ns)   --->   "%store_ln120 = store i3 0, i3 %stare_curenta" [multiplier.cpp:120]   --->   Operation 61 'store' 'store_ln120' <Predicate = (stare_curenta_load == 4)> <Delay = 1.70>
+ST_1 : Operation 62 [1/1] (1.64ns)   --->   "%br_ln0 = br void %sw.epilog"   --->   Operation 62 'br' 'br_ln0' <Predicate = (stare_curenta_load == 4)> <Delay = 1.64>
+ST_1 : Operation 63 [1/1] (1.70ns)   --->   "%store_ln46 = store i3 1, i3 %stare_curenta" [multiplier.cpp:46]   --->   Operation 63 'store' 'store_ln46' <Predicate = (stare_curenta_load != 4 & stare_curenta_load != 1 & stare_curenta_load != 2 & stare_curenta_load != 3)> <Delay = 1.70>
+ST_1 : Operation 64 [1/1] (1.64ns)   --->   "%br_ln47 = br void %sw.epilog" [multiplier.cpp:47]   --->   Operation 64 'br' 'br_ln47' <Predicate = (stare_curenta_load != 4 & stare_curenta_load != 1 & stare_curenta_load != 2 & stare_curenta_load != 3)> <Delay = 1.64>
+
+State 2 <SV = 1> <Delay = 6.81>
+ST_2 : Operation 65 [1/1] (0.00ns) (grouped into LUT with out node or_ln102_1)   --->   "%exp_final_flag_0 = phi i1 0, void %sw.bb32, i1 1, void %if.then34"   --->   Operation 65 'phi' 'exp_final_flag_0' <Predicate = (stare_curenta_load == 3)> <Delay = 0.00>
+ST_2 : Operation 66 [1/1] (1.04ns)   --->   "%select_ln100 = select i1 %icmp_ln100, i8 255, i8 %trunc_ln100" [multiplier.cpp:100]   --->   Operation 66 'select' 'select_ln100' <Predicate = (stare_curenta_load == 3)> <Delay = 1.04> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.04> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 67 [1/1] (2.11ns)   --->   "%icmp_ln101 = icmp_eq  i8 %select_ln100, i8 0" [multiplier.cpp:101]   --->   Operation 67 'icmp' 'icmp_ln101' <Predicate = (stare_curenta_load == 3)> <Delay = 2.11> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.11> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 68 [1/1] (0.97ns)   --->   "%or_ln102 = or i1 %icmp_ln100, i1 %icmp_ln101" [multiplier.cpp:102]   --->   Operation 68 'or' 'or_ln102' <Predicate = (stare_curenta_load == 3)> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 69 [1/1] (0.97ns) (out node of the LUT)   --->   "%or_ln102_1 = or i1 %or_ln102, i1 %exp_final_flag_0" [multiplier.cpp:102]   --->   Operation 69 'or' 'or_ln102_1' <Predicate = (stare_curenta_load == 3)> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 70 [1/1] (1.04ns)   --->   "%select_ln102 = select i1 %or_ln102, i8 %select_ln100, i8 %trunc_ln100" [multiplier.cpp:102]   --->   Operation 70 'select' 'select_ln102' <Predicate = (stare_curenta_load == 3)> <Delay = 1.04> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 1.04> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 71 [1/1] (0.00ns)   --->   "%zext_ln102 = zext i8 %select_ln102" [multiplier.cpp:102]   --->   Operation 71 'zext' 'zext_ln102' <Predicate = (stare_curenta_load == 3)> <Delay = 0.00>
+ST_2 : Operation 72 [1/1] (1.70ns)   --->   "%store_ln102 = store i3 4, i3 %stare_curenta" [multiplier.cpp:102]   --->   Operation 72 'store' 'store_ln102' <Predicate = (stare_curenta_load == 3)> <Delay = 1.70>
+ST_2 : Operation 73 [1/1] (1.64ns)   --->   "%br_ln103 = br void %sw.epilog" [multiplier.cpp:103]   --->   Operation 73 'br' 'br_ln103' <Predicate = (stare_curenta_load == 3)> <Delay = 1.64>
+ST_2 : Operation 74 [1/1] (0.00ns)   --->   "%sa_load = load i1 %sa" [multiplier.cpp:80]   --->   Operation 74 'load' 'sa_load' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 75 [1/1] (0.00ns)   --->   "%sb_load = load i1 %sb" [multiplier.cpp:80]   --->   Operation 75 'load' 'sb_load' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 76 [1/1] (0.97ns)   --->   "%xor_ln80 = xor i1 %sb_load, i1 %sa_load" [multiplier.cpp:80]   --->   Operation 76 'xor' 'xor_ln80' <Predicate = (stare_curenta_load == 2)> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 77 [1/1] (0.00ns)   --->   "%store_ln80 = store i1 %xor_ln80, i1 %semn_final" [multiplier.cpp:80]   --->   Operation 77 'store' 'store_ln80' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 78 [1/1] (0.00ns)   --->   "%ea_load = load i8 %ea" [multiplier.cpp:83]   --->   Operation 78 'load' 'ea_load' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 79 [1/1] (0.00ns)   --->   "%zext_ln83 = zext i8 %ea_load" [multiplier.cpp:83]   --->   Operation 79 'zext' 'zext_ln83' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 80 [1/1] (0.00ns)   --->   "%eb_load = load i8 %eb" [multiplier.cpp:83]   --->   Operation 80 'load' 'eb_load' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 81 [1/1] (0.00ns)   --->   "%zext_ln83_1 = zext i8 %eb_load" [multiplier.cpp:83]   --->   Operation 81 'zext' 'zext_ln83_1' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 82 [1/1] (2.11ns)   --->   "%add_ln83 = add i9 %zext_ln83_1, i9 385" [multiplier.cpp:83]   --->   Operation 82 'add' 'add_ln83' <Predicate = (stare_curenta_load == 2)> <Delay = 2.11> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.11> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 83 [1/1] (0.00ns)   --->   "%sext_ln83 = sext i9 %add_ln83" [multiplier.cpp:83]   --->   Operation 83 'sext' 'sext_ln83' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 84 [1/1] (2.11ns)   --->   "%add_ln83_1 = add i10 %sext_ln83, i10 %zext_ln83" [multiplier.cpp:83]   --->   Operation 84 'add' 'add_ln83_1' <Predicate = (stare_curenta_load == 2)> <Delay = 2.11> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.11> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 85 [1/1] (0.00ns)   --->   "%rbegin1 = specregionbegin i32 @_ssdm_op_SpecRegionBegin, void @empty" [multiplier.cpp:83]   --->   Operation 85 'specregionbegin' 'rbegin1' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 86 [1/1] (1.61ns)   --->   "%store_ln86 = store i48 %mul_ln86, i48 %produs_mantise" [multiplier.cpp:86]   --->   Operation 86 'store' 'store_ln86' <Predicate = (stare_curenta_load == 2)> <Delay = 1.61>
+ST_2 : Operation 87 [1/1] (0.00ns)   --->   "%rend2 = specregionend i32 @_ssdm_op_SpecRegionEnd, void @empty, i32 %rbegin1" [multiplier.cpp:86]   --->   Operation 87 'specregionend' 'rend2' <Predicate = (stare_curenta_load == 2)> <Delay = 0.00>
+ST_2 : Operation 88 [1/1] (1.70ns)   --->   "%store_ln88 = store i3 3, i3 %stare_curenta" [multiplier.cpp:88]   --->   Operation 88 'store' 'store_ln88' <Predicate = (stare_curenta_load == 2)> <Delay = 1.70>
+ST_2 : Operation 89 [1/1] (1.64ns)   --->   "%br_ln89 = br void %sw.epilog" [multiplier.cpp:89]   --->   Operation 89 'br' 'br_ln89' <Predicate = (stare_curenta_load == 2)> <Delay = 1.64>
+ST_2 : Operation 90 [1/1] (0.00ns)   --->   "%exp_final_flag_2 = phi i1 0, void %sw.bb, i1 %or_ln102_1, void %if.end36, i1 1, void %fpga_resource_hint.sw.bb23.1, i1 0, void %sw.bb1, i1 0, void %sw.bb45" [multiplier.cpp:102]   --->   Operation 90 'phi' 'exp_final_flag_2' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 91 [1/1] (0.00ns)   --->   "%exp_final_new_2 = phi i10 0, void %sw.bb, i10 %zext_ln102, void %if.end36, i10 %add_ln83_1, void %fpga_resource_hint.sw.bb23.1, i10 0, void %sw.bb1, i10 0, void %sw.bb45" [multiplier.cpp:102]   --->   Operation 91 'phi' 'exp_final_new_2' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 92 [1/1] (0.00ns)   --->   "%br_ln102 = br i1 %exp_final_flag_2, void %sw.epilog.new, void %mergeST" [multiplier.cpp:102]   --->   Operation 92 'br' 'br_ln102' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 93 [1/1] (0.00ns)   --->   "%store_ln83 = store i10 %exp_final_new_2, i10 %exp_final" [multiplier.cpp:83]   --->   Operation 93 'store' 'store_ln83' <Predicate = (exp_final_flag_2)> <Delay = 0.00>
+ST_2 : Operation 94 [1/1] (0.00ns)   --->   "%br_ln0 = br void %sw.epilog.new"   --->   Operation 94 'br' 'br_ln0' <Predicate = (exp_final_flag_2)> <Delay = 0.00>
+ST_2 : Operation 95 [1/1] (0.00ns)   --->   "%ret_ln123 = ret" [multiplier.cpp:123]   --->   Operation 95 'ret' 'ret_ln123' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 6.698ns
+The critical path consists of the following:
+	'load' operation 24 bit ('ma_load', multiplier.cpp:86) on static variable 'ma' [64]  (0.000 ns)
+	'mul' operation 48 bit ('mul_ln86', multiplier.cpp:86) [68]  (6.698 ns)
+
+ <State 2>: 6.817ns
+The critical path consists of the following:
+	'select' operation 8 bit ('select_ln100', multiplier.cpp:100) [43]  (1.041 ns)
+	'icmp' operation 1 bit ('icmp_ln101', multiplier.cpp:101) [44]  (2.115 ns)
+	'or' operation 1 bit ('or_ln102', multiplier.cpp:102) [45]  (0.978 ns)
+	'select' operation 8 bit ('select_ln102', multiplier.cpp:102) [47]  (1.041 ns)
+	multiplexor before 'phi' operation 10 bit ('exp_final_new_2', multiplier.cpp:102) with incoming values : ('zext_ln102', multiplier.cpp:102) ('add_ln83_1', multiplier.cpp:83) [110]  (1.642 ns)
+	'phi' operation 10 bit ('exp_final_new_2', multiplier.cpp:102) with incoming values : ('zext_ln102', multiplier.cpp:102) ('add_ln83_1', multiplier.cpp:83) [110]  (0.000 ns)
+	'store' operation 0 bit ('store_ln83', multiplier.cpp:83) of variable 'exp_final_new_2', multiplier.cpp:102 on static variable 'exp_final' [113]  (0.000 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

@@ -1,0 +1,16 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ipshared/515a/hdl/verilog/fsm_multiplier_mul_24ns_24ns_48_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsm_multiplier_mul_24ns_24ns_48_1_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/ipshared/515a/hdl/verilog/fsm_multiplier.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsm_multiplier
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.ip_user_files/bd/design_1/ip/design_1_fsm_multiplier_0_0/sim/design_1_fsm_multiplier_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_fsm_multiplier_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.ip_user_files/bd/design_1/ip/design_1_vio_0_0/sim/design_1_vio_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_vio_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.ip_user_files/bd/design_1/ip/design_1_xlconstant_0_0/sim/design_1_xlconstant_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_xlconstant_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.ip_user_files/bd/design_1/sim/design_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_1_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "W:/An3_S1/APM/TEMA2/multiplier_vivado/multiplier_vivado.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

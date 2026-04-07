@@ -1,0 +1,726 @@
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:6880:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:6880:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:6894:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:6894:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:6908:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:6908:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:8530:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:8530:7: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12670:72: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_cos_K0 type=ROM_1P impl=LUTRAM
+                                                                       ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12671:72: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_cos_K1 type=ROM_1P impl=LUTRAM
+                                                                       ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12672:72: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_cos_K2 type=ROM_1P impl=LUTRAM
+                                                                       ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12673:72: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_cos_K3 type=ROM_1P impl=LUTRAM
+                                                                       ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12674:72: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_cos_K4 type=ROM_1P impl=LUTRAM
+                                                                       ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12704:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::cos_K0 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12705:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::cos_K1 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12706:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::cos_K2 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12707:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::cos_K3 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12708:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::cos_K4 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12709:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_K0 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12710:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_K1 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12711:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_K2 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12712:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_K3 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12713:68: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=fourth_order_double::sin_K4 type=ROM_1P impl=LUTRAM
+                                                                   ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12763:71: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::sin_cos_K0 type=ROM_1P impl=LUTRAM
+                                                                      ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12764:71: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::sin_cos_K1 type=ROM_1P impl=LUTRAM
+                                                                      ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12765:71: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::sin_cos_K2 type=ROM_1P impl=LUTRAM
+                                                                      ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12792:67: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::cos_K0 type=ROM_1P impl=LUTRAM
+                                                                  ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12793:67: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::cos_K1 type=ROM_1P impl=LUTRAM
+                                                                  ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12794:67: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::cos_K2 type=ROM_1P impl=LUTRAM
+                                                                  ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12795:67: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::sin_K0 type=ROM_1P impl=LUTRAM
+                                                                  ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12796:67: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::sin_K1 type=ROM_1P impl=LUTRAM
+                                                                  ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12797:67: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=second_order_float::sin_K2 type=ROM_1P impl=LUTRAM
+                                                                  ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12833:73: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=first_order_fixed_16::sin_cos_K0 type=ROM_1P impl=LUTRAM
+                                                                        ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:12834:73: error: Invalid Directive: for current device, ROM_1P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=first_order_fixed_16::sin_cos_K1 type=ROM_1P impl=LUTRAM
+                                                                        ^
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13108:5: warning: Added loop label VITIS_LOOP_61_1:   [xilinx-label-all-loops]
+    for (int n=0; n<Nmax; n++){
+    ^~~
+    VITIS_LOOP_61_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13108:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13154:5: warning: Added loop label VITIS_LOOP_117_1:   [xilinx-label-all-loops]
+    for (int n=0; n<Nmax; n++){
+    ^~~
+    VITIS_LOOP_117_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13154:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13317:9: warning: Added loop label VITIS_LOOP_289_1:   [xilinx-label-all-loops]
+        for(int i=0;i<W-1;i++){
+        ^~~
+        VITIS_LOOP_289_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13317:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13469:9: warning: Added loop label VITIS_LOOP_449_1:   [xilinx-label-all-loops]
+        for(int i=0;i<W-1;i++){
+        ^~~
+        VITIS_LOOP_449_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13469:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13649:5: warning: Added loop label VITIS_LOOP_629_1:   [xilinx-label-all-loops]
+    for(int i=0;i<W+1;i++){
+    ^~~
+    VITIS_LOOP_629_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13649:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13653:5: warning: Added loop label VITIS_LOOP_633_2:   [xilinx-label-all-loops]
+    for(int i=0;i<W+1;i++){
+    ^~~
+    VITIS_LOOP_633_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13653:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13763:5: warning: Added loop label VITIS_LOOP_743_1:   [xilinx-label-all-loops]
+    for (int n=0; n<Nmax; n++){
+    ^~~
+    VITIS_LOOP_743_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13763:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13853:7: warning: Added loop label VITIS_LOOP_840_1:   [xilinx-label-all-loops]
+      for(int i=0;i<W-1;i++){
+      ^~~
+      VITIS_LOOP_840_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13853:7: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13872:7: warning: Added loop label VITIS_LOOP_859_2:   [xilinx-label-all-loops]
+      for(int i=0;i<W-1;i++){
+      ^~~
+      VITIS_LOOP_859_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:13872:7: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14162:5: warning: Added loop label VITIS_LOOP_1173_1:   [xilinx-label-all-loops]
+    for(int i=0; i<Nmax; i++) {
+    ^~~
+    VITIS_LOOP_1173_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14162:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14245:5: warning: Added loop label VITIS_LOOP_1256_1:   [xilinx-label-all-loops]
+    for(int i=0; i<Nmax; i++) {
+    ^~~
+    VITIS_LOOP_1256_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14245:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14651:13: warning: Added loop label VITIS_LOOP_68_1:   [xilinx-label-all-loops]
+            for (int j = 3; j >= I_+1; j--) {
+            ^~~
+            VITIS_LOOP_68_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14651:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14657:17: warning: Added loop label VITIS_LOOP_74_2:   [xilinx-label-all-loops]
+                for (int j = 3; j >= I_+1; j--){
+                ^~~
+                VITIS_LOOP_74_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14657:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14661:17: warning: Added loop label VITIS_LOOP_78_3:   [xilinx-label-all-loops]
+                for (int j = I_; j >= 0; j--){
+                ^~~
+                VITIS_LOOP_78_3: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14661:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14709:13: warning: Added loop label VITIS_LOOP_145_4:   [xilinx-label-all-loops]
+            for (int j = 9; j >= I_+4; j--) {
+            ^~~
+            VITIS_LOOP_145_4: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14709:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14715:17: warning: Added loop label VITIS_LOOP_151_5:   [xilinx-label-all-loops]
+                for (int j = 9; j >= I_+4; j--){
+                ^~~
+                VITIS_LOOP_151_5: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14715:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14719:17: warning: Added loop label VITIS_LOOP_155_6:   [xilinx-label-all-loops]
+                for (int j = I_+3; j >= 0; j--){
+                ^~~
+                VITIS_LOOP_155_6: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14719:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14734:9: warning: Added loop label VITIS_LOOP_170_7:   [xilinx-label-all-loops]
+        for (int j = 14; j < 22; j++){
+        ^~~
+        VITIS_LOOP_170_7: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14734:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14742:17: warning: Added loop label VITIS_LOOP_178_8:   [xilinx-label-all-loops]
+                for (int j = 0; j < 22; j++){
+                ^~~
+                VITIS_LOOP_178_8: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14742:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14807:13: warning: Added loop label VITIS_LOOP_243_9:   [xilinx-label-all-loops]
+            for (int j = 21; j >= I_+10; j--) {
+            ^~~
+            VITIS_LOOP_243_9: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14807:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14813:17: warning: Added loop label VITIS_LOOP_249_10:   [xilinx-label-all-loops]
+                for (int j = 21; j >= I_+10; j--) {
+                ^~~
+                VITIS_LOOP_249_10: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14813:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14817:17: warning: Added loop label VITIS_LOOP_253_11:   [xilinx-label-all-loops]
+                for (int j = I_+9; j >= 0; j--) {
+                ^~~
+                VITIS_LOOP_253_11: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14817:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14832:9: warning: Added loop label VITIS_LOOP_268_12:   [xilinx-label-all-loops]
+        for (int j = 27; j < 46; j++){
+        ^~~
+        VITIS_LOOP_268_12: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14832:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14840:17: warning: Added loop label VITIS_LOOP_276_13:   [xilinx-label-all-loops]
+                for (int j = 0; j < 46; j++) {
+                ^~~
+                VITIS_LOOP_276_13: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:14840:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15069:13: warning: Added loop label VITIS_LOOP_505_14:   [xilinx-label-all-loops]
+            for (int j = 45; j >= I_+22; j--) {
+            ^~~
+            VITIS_LOOP_505_14: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15069:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15075:17: warning: Added loop label VITIS_LOOP_511_15:   [xilinx-label-all-loops]
+                for (int j = 45; j >= I_+22; j--){
+                ^~~
+                VITIS_LOOP_511_15: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15075:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15079:17: warning: Added loop label VITIS_LOOP_515_16:   [xilinx-label-all-loops]
+                for (int j = I_+21; j >= 0; j--) {
+                ^~~
+                VITIS_LOOP_515_16: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15079:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15089:9: warning: Added loop label VITIS_LOOP_525_17:   [xilinx-label-all-loops]
+        for (int j = 32-F_; j < 32+I_; j++){
+        ^~~
+        VITIS_LOOP_525_17: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15089:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15093:9: warning: Added loop label VITIS_LOOP_529_18:   [xilinx-label-all-loops]
+        for (int j = 32+I_; j <= 64; j++){
+        ^~~
+        VITIS_LOOP_529_18: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15093:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15103:9: warning: Added loop label VITIS_LOOP_539_19:   [xilinx-label-all-loops]
+        for (int j = 37; j < 64; j++) {
+        ^~~
+        VITIS_LOOP_539_19: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15103:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15111:17: warning: Added loop label VITIS_LOOP_547_20:   [xilinx-label-all-loops]
+                for (int j = 0; j < 64; j++){
+                ^~~
+                VITIS_LOOP_547_20: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15111:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15472:13: warning: Added loop label VITIS_LOOP_908_21:   [xilinx-label-all-loops]
+            for (int j = 63; j >= I_+31; j--) {
+            ^~~
+            VITIS_LOOP_908_21: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15472:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15478:17: warning: Added loop label VITIS_LOOP_914_22:   [xilinx-label-all-loops]
+                for (int j = 63; j >= I_+31; j--) {
+                ^~~
+                VITIS_LOOP_914_22: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15478:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15482:17: warning: Added loop label VITIS_LOOP_918_23:   [xilinx-label-all-loops]
+                for (int j = I_+30; j >= 0; j--) {
+                ^~~
+                VITIS_LOOP_918_23: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15482:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15598:13: warning: Added loop label VITIS_LOOP_1034_1:   [xilinx-label-all-loops]
+            for (int j = 4; j >= I_+1; j--) {
+            ^~~
+            VITIS_LOOP_1034_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15598:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15604:17: warning: Added loop label VITIS_LOOP_1040_2:   [xilinx-label-all-loops]
+                for (int j = 4; j >= I_+1; j--) {
+                ^~~
+                VITIS_LOOP_1040_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15604:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15608:17: warning: Added loop label VITIS_LOOP_1044_3:   [xilinx-label-all-loops]
+                for (int j = I_; j >= 0; j--) {
+                ^~~
+                VITIS_LOOP_1044_3: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15608:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15695:13: warning: Added loop label VITIS_LOOP_1131_4:   [xilinx-label-all-loops]
+            for (int j = 10; j >= I_+4; j--) {
+            ^~~
+            VITIS_LOOP_1131_4: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15695:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15701:17: warning: Added loop label VITIS_LOOP_1137_5:   [xilinx-label-all-loops]
+                for (int j = 10; j >= I_+4; j--) {
+                ^~~
+                VITIS_LOOP_1137_5: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15701:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15705:17: warning: Added loop label VITIS_LOOP_1141_6:   [xilinx-label-all-loops]
+                for (int j = I_+3; j >= 0; j--) {
+                ^~~
+                VITIS_LOOP_1141_6: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15705:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15724:9: warning: Added loop label VITIS_LOOP_1160_7:   [xilinx-label-all-loops]
+        for (int j = wf+3; j < w-1; j++) {
+        ^~~
+        VITIS_LOOP_1160_7: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15724:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15731:17: warning: Added loop label VITIS_LOOP_1167_8:   [xilinx-label-all-loops]
+                for (int j = 0; j < 22; j++) {
+                ^~~
+                VITIS_LOOP_1167_8: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15731:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15847:13: warning: Added loop label VITIS_LOOP_1283_9:   [xilinx-label-all-loops]
+            for (int j = 22; j >= I_+10; j--) {
+            ^~~
+            VITIS_LOOP_1283_9: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15847:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15853:17: warning: Added loop label VITIS_LOOP_1289_10:   [xilinx-label-all-loops]
+                for (int j = 22; j >= I_+10; j--){
+                ^~~
+                VITIS_LOOP_1289_10: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15853:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15857:17: warning: Added loop label VITIS_LOOP_1293_11:   [xilinx-label-all-loops]
+                for (int j = I_+9; j >= 0; j--) {
+                ^~~
+                VITIS_LOOP_1293_11: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15857:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15877:9: warning: Added loop label VITIS_LOOP_1313_12:   [xilinx-label-all-loops]
+        for (int j = wf+4; j < w-1; j++){
+        ^~~
+        VITIS_LOOP_1313_12: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15877:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15884:17: warning: Added loop label VITIS_LOOP_1320_13:   [xilinx-label-all-loops]
+                for (int j = 0; j < 46; j++) {
+                ^~~
+                VITIS_LOOP_1320_13: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:15884:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16146:13: warning: Added loop label VITIS_LOOP_1582_14:   [xilinx-label-all-loops]
+            for (int j = 46; j >= I_+22; j--) {
+            ^~~
+            VITIS_LOOP_1582_14: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16146:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16152:17: warning: Added loop label VITIS_LOOP_1588_15:   [xilinx-label-all-loops]
+                for (int j = 46; j >= I_+22; j--) {
+                ^~~
+                VITIS_LOOP_1588_15: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16152:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16156:17: warning: Added loop label VITIS_LOOP_1592_16:   [xilinx-label-all-loops]
+                for (int j = I_+21; j >= 0; j--) {
+                ^~~
+                VITIS_LOOP_1592_16: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16156:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16180:9: warning: Added loop label VITIS_LOOP_1616_17:   [xilinx-label-all-loops]
+        for (int j = wf+5; j < w-1; j++){
+        ^~~
+        VITIS_LOOP_1616_17: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16180:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16187:17: warning: Added loop label VITIS_LOOP_1623_18:   [xilinx-label-all-loops]
+                for (int j = 0; j < 64; j++) {
+                ^~~
+                VITIS_LOOP_1623_18: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16187:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16617:13: warning: Added loop label VITIS_LOOP_2053_19:   [xilinx-label-all-loops]
+            for (int j = 64; j >= I_+31; j--) {
+            ^~~
+            VITIS_LOOP_2053_19: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16617:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16623:17: warning: Added loop label VITIS_LOOP_2059_20:   [xilinx-label-all-loops]
+                for (int j = 64; j >= I_+31; j--) {
+                ^~~
+                VITIS_LOOP_2059_20: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16623:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16627:17: warning: Added loop label VITIS_LOOP_2063_21:   [xilinx-label-all-loops]
+                for (int j = I_+30; j >= 0; j--) {
+                ^~~
+                VITIS_LOOP_2063_21: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16627:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16757:13: warning: Added loop label VITIS_LOOP_2193_1:   [xilinx-label-all-loops]
+            for(int j=3; j>=I+1; j--) {
+            ^~~
+            VITIS_LOOP_2193_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16757:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16764:17: warning: Added loop label VITIS_LOOP_2200_2:   [xilinx-label-all-loops]
+                for(int j=3; j>=I+1; j--) {
+                ^~~
+                VITIS_LOOP_2200_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16764:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16768:17: warning: Added loop label VITIS_LOOP_2204_3:   [xilinx-label-all-loops]
+                for(int j=I; j>=0; j--) {
+                ^~~
+                VITIS_LOOP_2204_3: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16768:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16815:13: warning: Added loop label VITIS_LOOP_2251_4:   [xilinx-label-all-loops]
+            for(int j=7; j>=3+I; j--) {
+            ^~~
+            VITIS_LOOP_2251_4: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16815:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16822:17: warning: Added loop label VITIS_LOOP_2258_5:   [xilinx-label-all-loops]
+                for(int j=7; j>=3+I; j--) {
+                ^~~
+                VITIS_LOOP_2258_5: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16822:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16826:17: warning: Added loop label VITIS_LOOP_2262_6:   [xilinx-label-all-loops]
+                for(int j=I+2; j>=0; j--) {
+                ^~~
+                VITIS_LOOP_2262_6: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16826:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16844:9: warning: Added loop label VITIS_LOOP_2280_7:   [xilinx-label-all-loops]
+        for(int j=11; j<16; j++) {
+        ^~~
+        VITIS_LOOP_2280_7: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16844:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16899:13: warning: Added loop label VITIS_LOOP_2335_8:   [xilinx-label-all-loops]
+            for(int j=15; j>=7+I; j--) {
+            ^~~
+            VITIS_LOOP_2335_8: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16899:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16906:17: warning: Added loop label VITIS_LOOP_2342_9:   [xilinx-label-all-loops]
+                for(int j=15; j>=7+I; j--) {
+                ^~~
+                VITIS_LOOP_2342_9: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16906:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16910:17: warning: Added loop label VITIS_LOOP_2346_10:   [xilinx-label-all-loops]
+                for(int j=6+I; j>=0; j--) {
+                ^~~
+                VITIS_LOOP_2346_10: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16910:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16928:9: warning: Added loop label VITIS_LOOP_2364_11:   [xilinx-label-all-loops]
+        for(int j=20; j<32; j++) {
+        ^~~
+        VITIS_LOOP_2364_11: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:16928:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17017:13: warning: Added loop label VITIS_LOOP_2453_12:   [xilinx-label-all-loops]
+            for(int j=31; j>=I+15; j--) {
+            ^~~
+            VITIS_LOOP_2453_12: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17017:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17024:17: warning: Added loop label VITIS_LOOP_2460_13:   [xilinx-label-all-loops]
+                for(int j=31; j>=I+15; j--) {
+                ^~~
+                VITIS_LOOP_2460_13: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17024:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17028:17: warning: Added loop label VITIS_LOOP_2464_14:   [xilinx-label-all-loops]
+                for(int j=I+14; j>=0; j--) {
+                ^~~
+                VITIS_LOOP_2464_14: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17028:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17038:9: warning: Added loop label VITIS_LOOP_2474_15:   [xilinx-label-all-loops]
+        for(int j=32-F; j<32+I; j++) {
+        ^~~
+        VITIS_LOOP_2474_15: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17038:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17042:9: warning: Added loop label VITIS_LOOP_2478_16:   [xilinx-label-all-loops]
+        for(int j=32+I; j<=64; j++) {
+        ^~~
+        VITIS_LOOP_2478_16: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17042:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17053:9: warning: Added loop label VITIS_LOOP_2489_17:   [xilinx-label-all-loops]
+        for(int j=37; j<64; j++) {
+        ^~~
+        VITIS_LOOP_2489_17: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17053:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17061:17: warning: Added loop label VITIS_LOOP_2497_18:   [xilinx-label-all-loops]
+                for(int j=0; j<64; j++) {
+                ^~~
+                VITIS_LOOP_2497_18: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17061:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17386:13: warning: Added loop label VITIS_LOOP_2822_19:   [xilinx-label-all-loops]
+            for(int j=63; j>=I+31; j--) {
+            ^~~
+            VITIS_LOOP_2822_19: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17386:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17393:17: warning: Added loop label VITIS_LOOP_2829_20:   [xilinx-label-all-loops]
+                for(int j=63; j>=I+31; j--) {
+                ^~~
+                VITIS_LOOP_2829_20: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17393:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17397:17: warning: Added loop label VITIS_LOOP_2833_21:   [xilinx-label-all-loops]
+                for(int j=I+30; j>=0; j--) {
+                ^~~
+                VITIS_LOOP_2833_21: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17397:17: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17485:4: warning: Added loop label VITIS_LOOP_2921_1:   [xilinx-label-all-loops]
+   for(int j = 5; j>=I_+2; j--) {
+   ^~~
+   VITIS_LOOP_2921_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17485:4: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17492:5: warning: Added loop label VITIS_LOOP_2928_2:   [xilinx-label-all-loops]
+    for(int j = 5; j>=I_+2; j--) {
+    ^~~
+    VITIS_LOOP_2928_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17492:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17496:5: warning: Added loop label VITIS_LOOP_2932_3:   [xilinx-label-all-loops]
+    for(int j = I_+1; j>=0; j--) {
+    ^~~
+    VITIS_LOOP_2932_3: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17496:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17511:3: warning: Added loop label VITIS_LOOP_2947_4:   [xilinx-label-all-loops]
+  for(int j = 11; j >=7; j--) {
+  ^~~
+  VITIS_LOOP_2947_4: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17511:3: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17543:4: warning: Added loop label VITIS_LOOP_2979_5:   [xilinx-label-all-loops]
+   for(int j = 11; j >= I_+5; j--) {
+   ^~~
+   VITIS_LOOP_2979_5: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17543:4: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17550:5: warning: Added loop label VITIS_LOOP_2986_6:   [xilinx-label-all-loops]
+    for(int j = 11; j>= I_+5; j--) {
+    ^~~
+    VITIS_LOOP_2986_6: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17550:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17554:5: warning: Added loop label VITIS_LOOP_2990_7:   [xilinx-label-all-loops]
+    for(int j = I_+4; j>=0; j--) {
+    ^~~
+    VITIS_LOOP_2990_7: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17554:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17569:3: warning: Added loop label VITIS_LOOP_3005_8:   [xilinx-label-all-loops]
+  for(int j = 25; j>=15; j--) {
+  ^~~
+  VITIS_LOOP_3005_8: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17569:3: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17619:4: warning: Added loop label VITIS_LOOP_3055_9:   [xilinx-label-all-loops]
+   for(int j = 25; j>= I_+12; j--) {
+   ^~~
+   VITIS_LOOP_3055_9: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17619:4: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17626:5: warning: Added loop label VITIS_LOOP_3062_10:   [xilinx-label-all-loops]
+    for(int j = 25; j>=I_+12; j--) {
+    ^~~
+    VITIS_LOOP_3062_10: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17626:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17630:5: warning: Added loop label VITIS_LOOP_3066_11:   [xilinx-label-all-loops]
+    for(int j = I_+11; j>=0; j--) {
+    ^~~
+    VITIS_LOOP_3066_11: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17630:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17645:3: warning: Added loop label VITIS_LOOP_3081_12:   [xilinx-label-all-loops]
+  for(int j = 51; j >= 29; j--) {
+  ^~~
+  VITIS_LOOP_3081_12: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17645:3: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17782:4: warning: Added loop label VITIS_LOOP_3218_13:   [xilinx-label-all-loops]
+   for(int j = 51; j >= 25 + I_; j--) {
+   ^~~
+   VITIS_LOOP_3218_13: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17782:4: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17789:5: warning: Added loop label VITIS_LOOP_3225_14:   [xilinx-label-all-loops]
+    for(int j = 51; j>=25 + I_; j--) {
+    ^~~
+    VITIS_LOOP_3225_14: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17789:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17793:5: warning: Added loop label VITIS_LOOP_3229_15:   [xilinx-label-all-loops]
+    for(int j = 24 + I_; j >= 0; j--) {
+    ^~~
+    VITIS_LOOP_3229_15: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17793:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17808:3: warning: Added loop label VITIS_LOOP_3244_16:   [xilinx-label-all-loops]
+  for(int j = 63; j >= 36; j--) {
+  ^~~
+  VITIS_LOOP_3244_16: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17808:3: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17968:4: warning: Added loop label VITIS_LOOP_3404_17:   [xilinx-label-all-loops]
+   for(int j = 63; j >= 31 + I_; j--) {
+   ^~~
+   VITIS_LOOP_3404_17: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17968:4: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17975:5: warning: Added loop label VITIS_LOOP_3411_18:   [xilinx-label-all-loops]
+    for(int j = 63; j >= 31 + I_; j--) {
+    ^~~
+    VITIS_LOOP_3411_18: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17975:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17979:5: warning: Added loop label VITIS_LOOP_3415_19:   [xilinx-label-all-loops]
+    for(int j = 30 + I_; j >= 0; j--) {
+    ^~~
+    VITIS_LOOP_3415_19: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:17979:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:18694:13: warning: Added loop label VITIS_LOOP_703_1:   [xilinx-label-all-loops]
+            for (b_exp = I_-1; b_exp >= -F_; b_exp--) {
+            ^~~
+            VITIS_LOOP_703_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:18694:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:18912:13: warning: Added loop label VITIS_LOOP_921_1:   [xilinx-label-all-loops]
+            for (b_exp = I_-1; b_exp >= -F_; b_exp--) {
+            ^~~
+            VITIS_LOOP_921_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:18912:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:19329:13: warning: Added loop label VITIS_LOOP_1345_1:   [xilinx-label-all-loops]
+            for (b_exp = I_-1; b_exp >= -F_; b_exp--) {
+            ^~~
+            VITIS_LOOP_1345_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:19329:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:19649:9: warning: Added loop label VITIS_LOOP_240_1:   [xilinx-label-all-loops]
+        for ( int pos = msbr-1; pos >= 0; pos-- ) {
+        ^~~
+        VITIS_LOOP_240_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:19649:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:19677:9: warning: Added loop label VITIS_LOOP_268_2:   [xilinx-label-all-loops]
+        for ( int pos = -1; pos >= -F_-1; pos-- ) {
+        ^~~
+        VITIS_LOOP_268_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:19677:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20379:13: warning: Added loop label VITIS_LOOP_48_1:   [xilinx-label-all-loops]
+            for (int j = 0; j < W_-1; j++){
+            ^~~
+            VITIS_LOOP_48_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20379:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20432:5: warning: Added loop label VITIS_LOOP_109_2:   [xilinx-label-all-loops]
+    for (int j = F_l+F_+I_m-1; j < F_l+W_+5; j++){
+    ^~~
+    VITIS_LOOP_109_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20432:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20446:13: warning: Added loop label VITIS_LOOP_123_3:   [xilinx-label-all-loops]
+            for (int j = WO_m-1; j >= W_-1; j--) {
+            ^~~
+            VITIS_LOOP_123_3: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20446:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20476:13: warning: Added loop label VITIS_LOOP_153_4:   [xilinx-label-all-loops]
+            for (int j = W_-2; j >= 0; j--){
+            ^~~
+            VITIS_LOOP_153_4: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20476:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20561:12: warning: Added loop label VITIS_LOOP_281_1:   [xilinx-label-all-loops]
+           for(int i = wf_log+we_log-2; i > WI_e - 2; --i) {
+           ^~~
+           VITIS_LOOP_281_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20561:12: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20581:16: warning: Added loop label VITIS_LOOP_301_2:   [xilinx-label-all-loops]
+               for (int j = WO_e-1; j >= W_-1; j--) {
+               ^~~
+               VITIS_LOOP_301_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20581:16: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20595:20: warning: Added loop label VITIS_LOOP_315_3:   [xilinx-label-all-loops]
+                   for(int i = 0; i < W_-1; ++i) {
+                   ^~~
+                   VITIS_LOOP_315_3: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20595:20: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20688:12: warning: Added loop label VITIS_LOOP_433_1:   [xilinx-label-all-loops]
+           for (int j =WO_d-1; j >= W_-1; j--) {
+           ^~~
+           VITIS_LOOP_433_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20688:12: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20702:15: warning: Added loop label VITIS_LOOP_447_2:   [xilinx-label-all-loops]
+              for(int i = 0; i < W_-1; ++i) {
+              ^~~
+              VITIS_LOOP_447_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20702:15: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20822:13: warning: Added loop label VITIS_LOOP_33_1:   [xilinx-label-all-loops]
+            for (int i = 0; i < W_-1; i++){
+            ^~~
+            VITIS_LOOP_33_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20822:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20946:13: warning: Added loop label VITIS_LOOP_183_1:   [xilinx-label-all-loops]
+            for (int i = 0; i < W_-1; i++){
+            ^~~
+            VITIS_LOOP_183_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:20946:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21001:13: warning: Added loop label VITIS_LOOP_248_1:   [xilinx-label-all-loops]
+            for (int i = 0; i < W_-1; i++){
+            ^~~
+            VITIS_LOOP_248_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21001:13: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21520:2: warning: Added loop label VITIS_LOOP_16_1:   [xilinx-label-all-loops]
+ for (int i=0; i<W_;i++)
+ ^~~
+ VITIS_LOOP_16_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21520:2: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21531:2: warning: Added loop label VITIS_LOOP_27_1:   [xilinx-label-all-loops]
+ for (int i=0; i<W_;i++)
+ ^~~
+ VITIS_LOOP_27_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21531:2: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21542:2: warning: Added loop label VITIS_LOOP_38_1:   [xilinx-label-all-loops]
+ for (int i=0; i<I_;i++)
+ ^~~
+ VITIS_LOOP_38_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21542:2: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21553:2: warning: Added loop label VITIS_LOOP_49_1:   [xilinx-label-all-loops]
+ for (int i=0; i<I_;i++)
+ ^~~
+ VITIS_LOOP_49_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21553:2: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21564:2: warning: Added loop label VITIS_LOOP_60_1:   [xilinx-label-all-loops]
+ for (int i=0; i<W_;i++)
+ ^~~
+ VITIS_LOOP_60_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21564:2: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21575:2: warning: Added loop label VITIS_LOOP_71_1:   [xilinx-label-all-loops]
+ for (int i=0; i<W_;i++)
+ ^~~
+ VITIS_LOOP_71_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21575:2: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21586:2: warning: Added loop label VITIS_LOOP_82_1:   [xilinx-label-all-loops]
+ for (int i=0; i<I_;i++)
+ ^~~
+ VITIS_LOOP_82_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21586:2: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21597:2: warning: Added loop label VITIS_LOOP_93_1:   [xilinx-label-all-loops]
+ for (int i=0; i<I_;i++)
+ ^~~
+ VITIS_LOOP_93_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:21597:2: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:23957:12: warning: Added loop label VITIS_LOOP_26_1:   [xilinx-label-all-loops]
+           for(int i = 0; i < W_-1; ++i) {
+           ^~~
+           VITIS_LOOP_26_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:23957:12: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:24021:7: warning: Added loop label VITIS_LOOP_40_1:   [xilinx-label-all-loops]
+      for(int pos = msbr - 1 ; pos >= -F-1; pos--) {
+      ^~~
+      VITIS_LOOP_40_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:24021:7: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:24138:9: warning: Added loop label VITIS_LOOP_49_1:   [xilinx-label-all-loops]
+        for(int pos = msbr - 1; pos >= 0; pos--) {
+        ^~~
+        VITIS_LOOP_49_1: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:24138:9: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:24163:5: warning: Added loop label VITIS_LOOP_81_2:   [xilinx-label-all-loops]
+    for(int pos = -1; pos >= -F-1; pos--) {
+    ^~~
+    VITIS_LOOP_81_2: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:24163:5: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:24233:8: warning: Added loop label VITIS_LOOP_169_3:   [xilinx-label-all-loops]
+       for(int i = 0; i < W - 1; ++i) {
+       ^~~
+       VITIS_LOOP_169_3: 
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:24233:8: note: FIX-IT applied suggested code changes
+W:\An3_S1\APM\TEMA2\FSM_multiplicator\FSM_multiplicator\hls\.autopilot\db\multiplier.pp.0.cpp:26496:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=produs_mantise op=mul impl=dsp
+        ^

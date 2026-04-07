@@ -1,0 +1,6 @@
+   Build using "C:/Xilinx/Vivado/Vitis/2024.2/vcxx/libexec/clang++"
+   Compiling testbench.cpp_pre.cpp.tb.cpp
+   Compiling apatb_fsm_multiplier.cpp
+   Compiling multiplier.cpp_pre.cpp.tb.cpp
+   Compiling apatb_fsm_multiplier_ir.ll
+   Generating cosim.tv.exe

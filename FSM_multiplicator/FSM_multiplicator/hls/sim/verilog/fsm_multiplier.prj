@@ -1,0 +1,6 @@
+sv work "glbl.v"
+sv xil_defaultlib "fsm_multiplier.autotb.v"
+sv xil_defaultlib "fsm_multiplier.v"
+sv xil_defaultlib "fsm_multiplier_mul_24ns_24ns_48_1_1.v"
+sv xil_defaultlib "dataflow_monitor.sv"
+

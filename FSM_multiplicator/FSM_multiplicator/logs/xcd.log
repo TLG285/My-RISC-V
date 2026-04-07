@@ -1,0 +1,525 @@
+01/03/26 13:07:14: Running xcd server. This server was built by gradle.
+01/03/26 13:07:14: Server was asked to start on port: '55232'
+01/03/26 13:07:14: Server is using token UUID: '0c9f3ee4-0e3a-47e7-87df-1ca8a4b3b55e'
+01/03/26 13:07:14: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/03/26 13:07:14: Attempting to start server on port '55232'
+01/03/26 13:07:14: Running Dispatch Server
+01/03/26 13:07:14: Version 2.2.0
+01/03/26 13:07:16: Dispatch Server: Accepted socket connection from client
+01/03/26 13:07:16: Starting Socket connection
+01/03/26 13:07:16: EXCHANGE_TOKEN received, server token: 0c9f3ee4-0e3a-47e7-87df-1ca8a4b3b55e, passed token: 0c9f3ee4-0e3a-47e7-87df-1ca8a4b3b55e
+01/03/26 13:07:17: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/03/26 13:07:17: SESSION_MGR: creating session with session uuid: '5da9a777-5726-4ea7-9a78-a8cf70a0b4ed' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:07:17: KERNEL_SVC: creating session with uuid: '5da9a777-5726-4ea7-9a78-a8cf70a0b4ed' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:07:17: GUIDANCE_SMGR: creating guidance session with uuid: '5da9a777-5726-4ea7-9a78-a8cf70a0b4ed' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:07:17: SYSTEM_DIAGRAM: creating session with uuid: '5da9a777-5726-4ea7-9a78-a8cf70a0b4ed' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:07:22: Dispatch Server: Accepted socket connection from client
+01/03/26 13:07:22: Starting Socket connection
+01/03/26 13:07:33: SESSION_MGR: closing session for UUID '5da9a777-5726-4ea7-9a78-a8cf70a0b4ed' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:07:33: KERNEL_SVC: closing session for UUID '5da9a777-5726-4ea7-9a78-a8cf70a0b4ed' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:07:33: GUIDANCE_SMGR: closing session for UUID '5da9a777-5726-4ea7-9a78-a8cf70a0b4ed' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:07:33: SYSTEM_DIAGRAM: closing session for UUID '5da9a777-5726-4ea7-9a78-a8cf70a0b4ed' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:07:33: STOP_SERVER received, server token: 0c9f3ee4-0e3a-47e7-87df-1ca8a4b3b55e, passed token: 0c9f3ee4-0e3a-47e7-87df-1ca8a4b3b55e
+01/03/26 13:07:33: Socket received request to stop server.
+01/03/26 13:07:33: Dispatch Server: do_await_stop
+01/03/26 13:07:33: SERVER: destructor for server bound to port 55232
+01/03/26 13:11:27: Running xcd server. This server was built by gradle.
+01/03/26 13:11:27: Server was asked to start on port: '54486'
+01/03/26 13:11:27: Server is using token UUID: 'f11dbe3d-910d-4a49-87b6-bfe105ee8f6c'
+01/03/26 13:11:27: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/03/26 13:11:27: Attempting to start server on port '54486'
+01/03/26 13:11:27: Running Dispatch Server
+01/03/26 13:11:27: Version 2.2.0
+01/03/26 13:11:29: Dispatch Server: Accepted socket connection from client
+01/03/26 13:11:29: Starting Socket connection
+01/03/26 13:11:29: EXCHANGE_TOKEN received, server token: f11dbe3d-910d-4a49-87b6-bfe105ee8f6c, passed token: f11dbe3d-910d-4a49-87b6-bfe105ee8f6c
+01/03/26 13:11:29: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/03/26 13:11:29: SESSION_MGR: creating session with session uuid: 'dc1d4a6d-954b-4b13-b690-3ccb6b38797a' and name 'v++_compile_FSM_multiplicator'
+01/03/26 13:11:29: KERNEL_SVC: creating session with uuid: 'dc1d4a6d-954b-4b13-b690-3ccb6b38797a' and name 'v++_compile_FSM_multiplicator'
+01/03/26 13:11:29: GUIDANCE_SMGR: creating guidance session with uuid: 'dc1d4a6d-954b-4b13-b690-3ccb6b38797a' and name 'v++_compile_FSM_multiplicator'
+01/03/26 13:11:29: SYSTEM_DIAGRAM: creating session with uuid: 'dc1d4a6d-954b-4b13-b690-3ccb6b38797a' and name 'v++_compile_FSM_multiplicator'
+01/03/26 13:11:32: Dispatch Server: Accepted socket connection from client
+01/03/26 13:11:32: Starting Socket connection
+01/03/26 13:12:00: SESSION_MGR: closing session for UUID 'dc1d4a6d-954b-4b13-b690-3ccb6b38797a' with name 'v++_compile_FSM_multiplicator'
+01/03/26 13:12:00: KERNEL_SVC: closing session for UUID 'dc1d4a6d-954b-4b13-b690-3ccb6b38797a' with name 'v++_compile_FSM_multiplicator'
+01/03/26 13:12:00: GUIDANCE_SMGR: closing session for UUID 'dc1d4a6d-954b-4b13-b690-3ccb6b38797a' with name 'v++_compile_FSM_multiplicator'
+01/03/26 13:12:00: SYSTEM_DIAGRAM: closing session for UUID 'dc1d4a6d-954b-4b13-b690-3ccb6b38797a' with name 'v++_compile_FSM_multiplicator'
+01/03/26 13:12:00: STOP_SERVER received, server token: f11dbe3d-910d-4a49-87b6-bfe105ee8f6c, passed token: f11dbe3d-910d-4a49-87b6-bfe105ee8f6c
+01/03/26 13:12:00: Socket received request to stop server.
+01/03/26 13:12:00: Dispatch Server: do_await_stop
+01/03/26 13:12:00: SERVER: destructor for server bound to port 54486
+01/03/26 13:17:16: Running xcd server. This server was built by gradle.
+01/03/26 13:17:16: Server was asked to start on port: '52991'
+01/03/26 13:17:16: Server is using token UUID: '98dcf3dd-3931-41f1-a0a9-3174e6f706d7'
+01/03/26 13:17:16: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/03/26 13:17:16: Attempting to start server on port '52991'
+01/03/26 13:17:16: Running Dispatch Server
+01/03/26 13:17:16: Version 2.2.0
+01/03/26 13:17:17: Dispatch Server: Accepted socket connection from client
+01/03/26 13:17:17: Starting Socket connection
+01/03/26 13:17:17: EXCHANGE_TOKEN received, server token: 98dcf3dd-3931-41f1-a0a9-3174e6f706d7, passed token: 98dcf3dd-3931-41f1-a0a9-3174e6f706d7
+01/03/26 13:17:18: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/03/26 13:17:18: SESSION_MGR: creating session with session uuid: '53d80f76-a926-4aa6-a64a-272f09d184aa' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:17:18: KERNEL_SVC: creating session with uuid: '53d80f76-a926-4aa6-a64a-272f09d184aa' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:17:18: GUIDANCE_SMGR: creating guidance session with uuid: '53d80f76-a926-4aa6-a64a-272f09d184aa' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:17:18: SYSTEM_DIAGRAM: creating session with uuid: '53d80f76-a926-4aa6-a64a-272f09d184aa' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:17:21: Dispatch Server: Accepted socket connection from client
+01/03/26 13:17:21: Starting Socket connection
+01/03/26 13:17:37: SESSION_MGR: closing session for UUID '53d80f76-a926-4aa6-a64a-272f09d184aa' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:17:37: KERNEL_SVC: closing session for UUID '53d80f76-a926-4aa6-a64a-272f09d184aa' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:17:37: GUIDANCE_SMGR: closing session for UUID '53d80f76-a926-4aa6-a64a-272f09d184aa' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:17:37: SYSTEM_DIAGRAM: closing session for UUID '53d80f76-a926-4aa6-a64a-272f09d184aa' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:17:37: STOP_SERVER received, server token: 98dcf3dd-3931-41f1-a0a9-3174e6f706d7, passed token: 98dcf3dd-3931-41f1-a0a9-3174e6f706d7
+01/03/26 13:17:37: Socket received request to stop server.
+01/03/26 13:17:37: Dispatch Server: do_await_stop
+01/03/26 13:17:37: SERVER: destructor for server bound to port 52991
+01/03/26 13:28:44: Running xcd server. This server was built by gradle.
+01/03/26 13:28:44: Server was asked to start on port: '62980'
+01/03/26 13:28:44: Server is using token UUID: '21eb2125-5c52-4c28-8a6b-c8ce7bb21f27'
+01/03/26 13:28:44: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/03/26 13:28:44: Attempting to start server on port '62980'
+01/03/26 13:28:44: Running Dispatch Server
+01/03/26 13:28:44: Version 2.2.0
+01/03/26 13:28:46: Dispatch Server: Accepted socket connection from client
+01/03/26 13:28:46: Starting Socket connection
+01/03/26 13:28:46: EXCHANGE_TOKEN received, server token: 21eb2125-5c52-4c28-8a6b-c8ce7bb21f27, passed token: 21eb2125-5c52-4c28-8a6b-c8ce7bb21f27
+01/03/26 13:28:46: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/03/26 13:28:46: SESSION_MGR: creating session with session uuid: 'f3d97627-6c18-4294-91c4-f5e04f7940b7' and name 'v++_compile_FSM_multiplicator'
+01/03/26 13:28:46: KERNEL_SVC: creating session with uuid: 'f3d97627-6c18-4294-91c4-f5e04f7940b7' and name 'v++_compile_FSM_multiplicator'
+01/03/26 13:28:46: GUIDANCE_SMGR: creating guidance session with uuid: 'f3d97627-6c18-4294-91c4-f5e04f7940b7' and name 'v++_compile_FSM_multiplicator'
+01/03/26 13:28:46: SYSTEM_DIAGRAM: creating session with uuid: 'f3d97627-6c18-4294-91c4-f5e04f7940b7' and name 'v++_compile_FSM_multiplicator'
+01/03/26 13:28:48: Dispatch Server: Accepted socket connection from client
+01/03/26 13:28:48: Starting Socket connection
+01/03/26 13:29:16: SESSION_MGR: closing session for UUID 'f3d97627-6c18-4294-91c4-f5e04f7940b7' with name 'v++_compile_FSM_multiplicator'
+01/03/26 13:29:16: KERNEL_SVC: closing session for UUID 'f3d97627-6c18-4294-91c4-f5e04f7940b7' with name 'v++_compile_FSM_multiplicator'
+01/03/26 13:29:16: GUIDANCE_SMGR: closing session for UUID 'f3d97627-6c18-4294-91c4-f5e04f7940b7' with name 'v++_compile_FSM_multiplicator'
+01/03/26 13:29:16: SYSTEM_DIAGRAM: closing session for UUID 'f3d97627-6c18-4294-91c4-f5e04f7940b7' with name 'v++_compile_FSM_multiplicator'
+01/03/26 13:29:16: STOP_SERVER received, server token: 21eb2125-5c52-4c28-8a6b-c8ce7bb21f27, passed token: 21eb2125-5c52-4c28-8a6b-c8ce7bb21f27
+01/03/26 13:29:16: Socket received request to stop server.
+01/03/26 13:29:16: Dispatch Server: do_await_stop
+01/03/26 13:29:16: SERVER: destructor for server bound to port 62980
+01/03/26 13:32:48: Running xcd server. This server was built by gradle.
+01/03/26 13:32:48: Server was asked to start on port: '56205'
+01/03/26 13:32:48: Server is using token UUID: 'e2bf45b0-94c4-4db2-bba6-202d1d302144'
+01/03/26 13:32:48: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/03/26 13:32:48: Attempting to start server on port '56205'
+01/03/26 13:32:48: Running Dispatch Server
+01/03/26 13:32:48: Version 2.2.0
+01/03/26 13:32:50: Dispatch Server: Accepted socket connection from client
+01/03/26 13:32:50: Starting Socket connection
+01/03/26 13:32:50: EXCHANGE_TOKEN received, server token: e2bf45b0-94c4-4db2-bba6-202d1d302144, passed token: e2bf45b0-94c4-4db2-bba6-202d1d302144
+01/03/26 13:32:51: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/03/26 13:32:51: SESSION_MGR: creating session with session uuid: '41904018-9ca1-45e2-94e2-36d715a898d3' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:32:51: KERNEL_SVC: creating session with uuid: '41904018-9ca1-45e2-94e2-36d715a898d3' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:32:51: GUIDANCE_SMGR: creating guidance session with uuid: '41904018-9ca1-45e2-94e2-36d715a898d3' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:32:51: SYSTEM_DIAGRAM: creating session with uuid: '41904018-9ca1-45e2-94e2-36d715a898d3' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:32:53: Dispatch Server: Accepted socket connection from client
+01/03/26 13:32:53: Starting Socket connection
+01/03/26 13:32:59: SESSION_MGR: closing session for UUID '41904018-9ca1-45e2-94e2-36d715a898d3' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:32:59: KERNEL_SVC: closing session for UUID '41904018-9ca1-45e2-94e2-36d715a898d3' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:32:59: GUIDANCE_SMGR: closing session for UUID '41904018-9ca1-45e2-94e2-36d715a898d3' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:32:59: SYSTEM_DIAGRAM: closing session for UUID '41904018-9ca1-45e2-94e2-36d715a898d3' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 13:32:59: STOP_SERVER received, server token: e2bf45b0-94c4-4db2-bba6-202d1d302144, passed token: e2bf45b0-94c4-4db2-bba6-202d1d302144
+01/03/26 13:32:59: Socket received request to stop server.
+01/03/26 13:32:59: Dispatch Server: do_await_stop
+01/03/26 13:32:59: SERVER: destructor for server bound to port 56205
+01/03/26 14:57:18: Running xcd server. This server was built by gradle.
+01/03/26 14:57:18: Server was asked to start on port: '64506'
+01/03/26 14:57:18: Server is using token UUID: '3b86d2c2-347e-44af-9b35-eab7eb9b2eae'
+01/03/26 14:57:18: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/03/26 14:57:18: Attempting to start server on port '64506'
+01/03/26 14:57:18: Running Dispatch Server
+01/03/26 14:57:18: Version 2.2.0
+01/03/26 14:57:20: Dispatch Server: Accepted socket connection from client
+01/03/26 14:57:20: Starting Socket connection
+01/03/26 14:57:20: EXCHANGE_TOKEN received, server token: 3b86d2c2-347e-44af-9b35-eab7eb9b2eae, passed token: 3b86d2c2-347e-44af-9b35-eab7eb9b2eae
+01/03/26 14:57:20: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/03/26 14:57:20: SESSION_MGR: creating session with session uuid: '924f48db-50e3-47fe-aa79-0cc4808dab72' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:57:20: KERNEL_SVC: creating session with uuid: '924f48db-50e3-47fe-aa79-0cc4808dab72' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:57:20: GUIDANCE_SMGR: creating guidance session with uuid: '924f48db-50e3-47fe-aa79-0cc4808dab72' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:57:20: SYSTEM_DIAGRAM: creating session with uuid: '924f48db-50e3-47fe-aa79-0cc4808dab72' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:57:23: Dispatch Server: Accepted socket connection from client
+01/03/26 14:57:23: Starting Socket connection
+01/03/26 14:57:30: SESSION_MGR: closing session for UUID '924f48db-50e3-47fe-aa79-0cc4808dab72' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:57:30: KERNEL_SVC: closing session for UUID '924f48db-50e3-47fe-aa79-0cc4808dab72' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:57:30: GUIDANCE_SMGR: closing session for UUID '924f48db-50e3-47fe-aa79-0cc4808dab72' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:57:30: SYSTEM_DIAGRAM: closing session for UUID '924f48db-50e3-47fe-aa79-0cc4808dab72' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:57:30: STOP_SERVER received, server token: 3b86d2c2-347e-44af-9b35-eab7eb9b2eae, passed token: 3b86d2c2-347e-44af-9b35-eab7eb9b2eae
+01/03/26 14:57:30: Socket received request to stop server.
+01/03/26 14:57:30: Dispatch Server: do_await_stop
+01/03/26 14:57:30: SERVER: destructor for server bound to port 64506
+01/03/26 14:58:28: Running xcd server. This server was built by gradle.
+01/03/26 14:58:28: Server was asked to start on port: '50615'
+01/03/26 14:58:28: Server is using token UUID: 'ca494bca-99e1-4234-a678-4578e8e65ecf'
+01/03/26 14:58:28: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/03/26 14:58:28: Attempting to start server on port '50615'
+01/03/26 14:58:28: Running Dispatch Server
+01/03/26 14:58:28: Version 2.2.0
+01/03/26 14:58:30: Dispatch Server: Accepted socket connection from client
+01/03/26 14:58:30: Starting Socket connection
+01/03/26 14:58:30: EXCHANGE_TOKEN received, server token: ca494bca-99e1-4234-a678-4578e8e65ecf, passed token: ca494bca-99e1-4234-a678-4578e8e65ecf
+01/03/26 14:58:30: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/03/26 14:58:30: SESSION_MGR: creating session with session uuid: '93a05423-127d-43b5-a503-c7bffa32e8b7' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:58:30: KERNEL_SVC: creating session with uuid: '93a05423-127d-43b5-a503-c7bffa32e8b7' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:58:30: GUIDANCE_SMGR: creating guidance session with uuid: '93a05423-127d-43b5-a503-c7bffa32e8b7' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:58:30: SYSTEM_DIAGRAM: creating session with uuid: '93a05423-127d-43b5-a503-c7bffa32e8b7' and name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:58:33: Dispatch Server: Accepted socket connection from client
+01/03/26 14:58:33: Starting Socket connection
+01/03/26 14:58:34: SESSION_MGR: closing session for UUID '93a05423-127d-43b5-a503-c7bffa32e8b7' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:58:34: KERNEL_SVC: closing session for UUID '93a05423-127d-43b5-a503-c7bffa32e8b7' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:58:34: GUIDANCE_SMGR: closing session for UUID '93a05423-127d-43b5-a503-c7bffa32e8b7' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:58:34: SYSTEM_DIAGRAM: closing session for UUID '93a05423-127d-43b5-a503-c7bffa32e8b7' with name 'vitis-run_compile_FSM_multiplicator'
+01/03/26 14:58:34: STOP_SERVER received, server token: ca494bca-99e1-4234-a678-4578e8e65ecf, passed token: ca494bca-99e1-4234-a678-4578e8e65ecf
+01/03/26 14:58:34: Socket received request to stop server.
+01/03/26 14:58:34: Dispatch Server: do_await_stop
+01/03/26 14:58:34: SERVER: destructor for server bound to port 50615
+01/21/26 09:31:20: Running xcd server. This server was built by gradle.
+01/21/26 09:31:20: Server was asked to start on port: '61688'
+01/21/26 09:31:20: Server is using token UUID: 'fa949fb3-7409-490c-b00e-423c5b8d6348'
+01/21/26 09:31:20: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 09:31:20: Attempting to start server on port '61688'
+01/21/26 09:31:20: Running Dispatch Server
+01/21/26 09:31:20: Version 2.2.0
+01/21/26 09:31:21: Dispatch Server: Accepted socket connection from client
+01/21/26 09:31:21: Starting Socket connection
+01/21/26 09:31:21: EXCHANGE_TOKEN received, server token: fa949fb3-7409-490c-b00e-423c5b8d6348, passed token: fa949fb3-7409-490c-b00e-423c5b8d6348
+01/21/26 09:31:22: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 09:31:22: SESSION_MGR: creating session with session uuid: 'b55d560a-032f-40aa-8567-ba797c0e643d' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 09:31:22: KERNEL_SVC: creating session with uuid: 'b55d560a-032f-40aa-8567-ba797c0e643d' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 09:31:22: GUIDANCE_SMGR: creating guidance session with uuid: 'b55d560a-032f-40aa-8567-ba797c0e643d' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 09:31:22: SYSTEM_DIAGRAM: creating session with uuid: 'b55d560a-032f-40aa-8567-ba797c0e643d' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 09:31:29: Dispatch Server: Accepted socket connection from client
+01/21/26 09:31:29: Starting Socket connection
+01/21/26 09:31:32: SESSION_MGR: closing session for UUID 'b55d560a-032f-40aa-8567-ba797c0e643d' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 09:31:32: KERNEL_SVC: closing session for UUID 'b55d560a-032f-40aa-8567-ba797c0e643d' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 09:31:32: GUIDANCE_SMGR: closing session for UUID 'b55d560a-032f-40aa-8567-ba797c0e643d' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 09:31:32: SYSTEM_DIAGRAM: closing session for UUID 'b55d560a-032f-40aa-8567-ba797c0e643d' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 09:31:32: STOP_SERVER received, server token: fa949fb3-7409-490c-b00e-423c5b8d6348, passed token: fa949fb3-7409-490c-b00e-423c5b8d6348
+01/21/26 09:31:32: Socket received request to stop server.
+01/21/26 09:31:32: Dispatch Server: do_await_stop
+01/21/26 09:31:32: SERVER: destructor for server bound to port 61688
+01/21/26 11:42:56: Running xcd server. This server was built by gradle.
+01/21/26 11:42:56: Server was asked to start on port: '51892'
+01/21/26 11:42:56: Server is using token UUID: 'b3365ed4-964d-432a-a020-002d06c2f8d8'
+01/21/26 11:42:56: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 11:42:56: Attempting to start server on port '51892'
+01/21/26 11:42:56: Running Dispatch Server
+01/21/26 11:42:56: Version 2.2.0
+01/21/26 11:42:57: Dispatch Server: Accepted socket connection from client
+01/21/26 11:42:57: Starting Socket connection
+01/21/26 11:42:57: EXCHANGE_TOKEN received, server token: b3365ed4-964d-432a-a020-002d06c2f8d8, passed token: b3365ed4-964d-432a-a020-002d06c2f8d8
+01/21/26 11:42:58: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 11:42:58: SESSION_MGR: creating session with session uuid: '7dcbcea5-e07c-42f3-8b7e-8446fd693d3b' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:42:58: KERNEL_SVC: creating session with uuid: '7dcbcea5-e07c-42f3-8b7e-8446fd693d3b' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:42:58: GUIDANCE_SMGR: creating guidance session with uuid: '7dcbcea5-e07c-42f3-8b7e-8446fd693d3b' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:42:58: SYSTEM_DIAGRAM: creating session with uuid: '7dcbcea5-e07c-42f3-8b7e-8446fd693d3b' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:01: Dispatch Server: Accepted socket connection from client
+01/21/26 11:43:01: Starting Socket connection
+01/21/26 11:43:01: SESSION_MGR: closing session for UUID '7dcbcea5-e07c-42f3-8b7e-8446fd693d3b' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:01: KERNEL_SVC: closing session for UUID '7dcbcea5-e07c-42f3-8b7e-8446fd693d3b' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:01: GUIDANCE_SMGR: closing session for UUID '7dcbcea5-e07c-42f3-8b7e-8446fd693d3b' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:01: SYSTEM_DIAGRAM: closing session for UUID '7dcbcea5-e07c-42f3-8b7e-8446fd693d3b' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:01: STOP_SERVER received, server token: b3365ed4-964d-432a-a020-002d06c2f8d8, passed token: b3365ed4-964d-432a-a020-002d06c2f8d8
+01/21/26 11:43:01: Socket received request to stop server.
+01/21/26 11:43:01: Dispatch Server: do_await_stop
+01/21/26 11:43:01: SERVER: destructor for server bound to port 51892
+01/21/26 11:43:16: Running xcd server. This server was built by gradle.
+01/21/26 11:43:16: Server was asked to start on port: '51895'
+01/21/26 11:43:16: Server is using token UUID: '6947865a-b2ed-4177-8882-1e60b3e27915'
+01/21/26 11:43:16: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 11:43:16: Attempting to start server on port '51895'
+01/21/26 11:43:16: Running Dispatch Server
+01/21/26 11:43:16: Version 2.2.0
+01/21/26 11:43:18: Dispatch Server: Accepted socket connection from client
+01/21/26 11:43:18: Starting Socket connection
+01/21/26 11:43:18: EXCHANGE_TOKEN received, server token: 6947865a-b2ed-4177-8882-1e60b3e27915, passed token: 6947865a-b2ed-4177-8882-1e60b3e27915
+01/21/26 11:43:18: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 11:43:18: SESSION_MGR: creating session with session uuid: '8036537f-29c2-4a6c-8425-d81b2a1d4847' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:18: KERNEL_SVC: creating session with uuid: '8036537f-29c2-4a6c-8425-d81b2a1d4847' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:18: GUIDANCE_SMGR: creating guidance session with uuid: '8036537f-29c2-4a6c-8425-d81b2a1d4847' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:18: SYSTEM_DIAGRAM: creating session with uuid: '8036537f-29c2-4a6c-8425-d81b2a1d4847' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:21: Dispatch Server: Accepted socket connection from client
+01/21/26 11:43:21: Starting Socket connection
+01/21/26 11:43:21: SESSION_MGR: closing session for UUID '8036537f-29c2-4a6c-8425-d81b2a1d4847' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:21: KERNEL_SVC: closing session for UUID '8036537f-29c2-4a6c-8425-d81b2a1d4847' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:21: GUIDANCE_SMGR: closing session for UUID '8036537f-29c2-4a6c-8425-d81b2a1d4847' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:21: SYSTEM_DIAGRAM: closing session for UUID '8036537f-29c2-4a6c-8425-d81b2a1d4847' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:21: STOP_SERVER received, server token: 6947865a-b2ed-4177-8882-1e60b3e27915, passed token: 6947865a-b2ed-4177-8882-1e60b3e27915
+01/21/26 11:43:21: Socket received request to stop server.
+01/21/26 11:43:21: Dispatch Server: do_await_stop
+01/21/26 11:43:21: SERVER: destructor for server bound to port 51895
+01/21/26 11:43:36: Running xcd server. This server was built by gradle.
+01/21/26 11:43:36: Server was asked to start on port: '51898'
+01/21/26 11:43:36: Server is using token UUID: '5e90d589-327b-42d7-b170-ebb2ce2c27fd'
+01/21/26 11:43:36: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 11:43:36: Attempting to start server on port '51898'
+01/21/26 11:43:36: Running Dispatch Server
+01/21/26 11:43:36: Version 2.2.0
+01/21/26 11:43:37: Dispatch Server: Accepted socket connection from client
+01/21/26 11:43:37: Starting Socket connection
+01/21/26 11:43:37: EXCHANGE_TOKEN received, server token: 5e90d589-327b-42d7-b170-ebb2ce2c27fd, passed token: 5e90d589-327b-42d7-b170-ebb2ce2c27fd
+01/21/26 11:43:38: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 11:43:38: SESSION_MGR: creating session with session uuid: 'f6c09bd3-5864-4daf-a951-2d9fd580bc7f' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:38: KERNEL_SVC: creating session with uuid: 'f6c09bd3-5864-4daf-a951-2d9fd580bc7f' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:38: GUIDANCE_SMGR: creating guidance session with uuid: 'f6c09bd3-5864-4daf-a951-2d9fd580bc7f' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:38: SYSTEM_DIAGRAM: creating session with uuid: 'f6c09bd3-5864-4daf-a951-2d9fd580bc7f' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:41: Dispatch Server: Accepted socket connection from client
+01/21/26 11:43:41: Starting Socket connection
+01/21/26 11:43:41: SESSION_MGR: closing session for UUID 'f6c09bd3-5864-4daf-a951-2d9fd580bc7f' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:41: KERNEL_SVC: closing session for UUID 'f6c09bd3-5864-4daf-a951-2d9fd580bc7f' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:41: GUIDANCE_SMGR: closing session for UUID 'f6c09bd3-5864-4daf-a951-2d9fd580bc7f' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:41: SYSTEM_DIAGRAM: closing session for UUID 'f6c09bd3-5864-4daf-a951-2d9fd580bc7f' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:43:41: STOP_SERVER received, server token: 5e90d589-327b-42d7-b170-ebb2ce2c27fd, passed token: 5e90d589-327b-42d7-b170-ebb2ce2c27fd
+01/21/26 11:43:41: Socket received request to stop server.
+01/21/26 11:43:41: Dispatch Server: do_await_stop
+01/21/26 11:43:41: SERVER: destructor for server bound to port 51898
+01/21/26 11:49:59: Running xcd server. This server was built by gradle.
+01/21/26 11:49:59: Server was asked to start on port: '55715'
+01/21/26 11:49:59: Server is using token UUID: '1801de73-6981-454d-a0c9-0568316c2883'
+01/21/26 11:49:59: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 11:49:59: Attempting to start server on port '55715'
+01/21/26 11:49:59: Running Dispatch Server
+01/21/26 11:49:59: Version 2.2.0
+01/21/26 11:50:01: Dispatch Server: Accepted socket connection from client
+01/21/26 11:50:01: Starting Socket connection
+01/21/26 11:50:01: EXCHANGE_TOKEN received, server token: 1801de73-6981-454d-a0c9-0568316c2883, passed token: 1801de73-6981-454d-a0c9-0568316c2883
+01/21/26 11:50:01: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 11:50:01: SESSION_MGR: creating session with session uuid: '520ca1ff-8ee0-4ba2-9b46-ac7a9a4f3098' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:01: KERNEL_SVC: creating session with uuid: '520ca1ff-8ee0-4ba2-9b46-ac7a9a4f3098' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:01: GUIDANCE_SMGR: creating guidance session with uuid: '520ca1ff-8ee0-4ba2-9b46-ac7a9a4f3098' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:01: SYSTEM_DIAGRAM: creating session with uuid: '520ca1ff-8ee0-4ba2-9b46-ac7a9a4f3098' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:04: Dispatch Server: Accepted socket connection from client
+01/21/26 11:50:04: Starting Socket connection
+01/21/26 11:50:04: SESSION_MGR: closing session for UUID '520ca1ff-8ee0-4ba2-9b46-ac7a9a4f3098' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:04: KERNEL_SVC: closing session for UUID '520ca1ff-8ee0-4ba2-9b46-ac7a9a4f3098' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:04: GUIDANCE_SMGR: closing session for UUID '520ca1ff-8ee0-4ba2-9b46-ac7a9a4f3098' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:04: SYSTEM_DIAGRAM: closing session for UUID '520ca1ff-8ee0-4ba2-9b46-ac7a9a4f3098' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:04: STOP_SERVER received, server token: 1801de73-6981-454d-a0c9-0568316c2883, passed token: 1801de73-6981-454d-a0c9-0568316c2883
+01/21/26 11:50:04: Socket received request to stop server.
+01/21/26 11:50:04: Dispatch Server: do_await_stop
+01/21/26 11:50:04: SERVER: destructor for server bound to port 55715
+01/21/26 11:50:24: Running xcd server. This server was built by gradle.
+01/21/26 11:50:24: Server was asked to start on port: '55719'
+01/21/26 11:50:24: Server is using token UUID: 'e61926a7-7c49-48e4-818c-67eef0172b3a'
+01/21/26 11:50:24: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 11:50:24: Attempting to start server on port '55719'
+01/21/26 11:50:24: Running Dispatch Server
+01/21/26 11:50:24: Version 2.2.0
+01/21/26 11:50:25: Dispatch Server: Accepted socket connection from client
+01/21/26 11:50:25: Starting Socket connection
+01/21/26 11:50:25: EXCHANGE_TOKEN received, server token: e61926a7-7c49-48e4-818c-67eef0172b3a, passed token: e61926a7-7c49-48e4-818c-67eef0172b3a
+01/21/26 11:50:26: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 11:50:26: SESSION_MGR: creating session with session uuid: '3dbfc9f9-1719-4bfb-a0ea-655889e24f66' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:26: KERNEL_SVC: creating session with uuid: '3dbfc9f9-1719-4bfb-a0ea-655889e24f66' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:26: GUIDANCE_SMGR: creating guidance session with uuid: '3dbfc9f9-1719-4bfb-a0ea-655889e24f66' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:26: SYSTEM_DIAGRAM: creating session with uuid: '3dbfc9f9-1719-4bfb-a0ea-655889e24f66' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:29: Dispatch Server: Accepted socket connection from client
+01/21/26 11:50:29: Starting Socket connection
+01/21/26 11:50:29: SESSION_MGR: closing session for UUID '3dbfc9f9-1719-4bfb-a0ea-655889e24f66' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:29: KERNEL_SVC: closing session for UUID '3dbfc9f9-1719-4bfb-a0ea-655889e24f66' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:29: GUIDANCE_SMGR: closing session for UUID '3dbfc9f9-1719-4bfb-a0ea-655889e24f66' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:29: SYSTEM_DIAGRAM: closing session for UUID '3dbfc9f9-1719-4bfb-a0ea-655889e24f66' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:50:29: STOP_SERVER received, server token: e61926a7-7c49-48e4-818c-67eef0172b3a, passed token: e61926a7-7c49-48e4-818c-67eef0172b3a
+01/21/26 11:50:29: Socket received request to stop server.
+01/21/26 11:50:29: Dispatch Server: do_await_stop
+01/21/26 11:50:29: SERVER: destructor for server bound to port 55719
+01/21/26 11:53:19: Running xcd server. This server was built by gradle.
+01/21/26 11:53:19: Server was asked to start on port: '60900'
+01/21/26 11:53:19: Server is using token UUID: '096acc0d-ed85-4f8f-a77b-f403294f0ec9'
+01/21/26 11:53:19: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 11:53:19: Attempting to start server on port '60900'
+01/21/26 11:53:19: Running Dispatch Server
+01/21/26 11:53:19: Version 2.2.0
+01/21/26 11:53:21: Dispatch Server: Accepted socket connection from client
+01/21/26 11:53:21: Starting Socket connection
+01/21/26 11:53:21: EXCHANGE_TOKEN received, server token: 096acc0d-ed85-4f8f-a77b-f403294f0ec9, passed token: 096acc0d-ed85-4f8f-a77b-f403294f0ec9
+01/21/26 11:53:21: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 11:53:21: SESSION_MGR: creating session with session uuid: 'a0be536d-0e6f-48b8-b4e6-7d834a6a65b9' and name 'v++_compile_FSM_multiplicator'
+01/21/26 11:53:21: KERNEL_SVC: creating session with uuid: 'a0be536d-0e6f-48b8-b4e6-7d834a6a65b9' and name 'v++_compile_FSM_multiplicator'
+01/21/26 11:53:21: GUIDANCE_SMGR: creating guidance session with uuid: 'a0be536d-0e6f-48b8-b4e6-7d834a6a65b9' and name 'v++_compile_FSM_multiplicator'
+01/21/26 11:53:21: SYSTEM_DIAGRAM: creating session with uuid: 'a0be536d-0e6f-48b8-b4e6-7d834a6a65b9' and name 'v++_compile_FSM_multiplicator'
+01/21/26 11:53:24: Dispatch Server: Accepted socket connection from client
+01/21/26 11:53:24: Starting Socket connection
+01/21/26 11:53:55: SESSION_MGR: closing session for UUID 'a0be536d-0e6f-48b8-b4e6-7d834a6a65b9' with name 'v++_compile_FSM_multiplicator'
+01/21/26 11:53:55: KERNEL_SVC: closing session for UUID 'a0be536d-0e6f-48b8-b4e6-7d834a6a65b9' with name 'v++_compile_FSM_multiplicator'
+01/21/26 11:53:55: GUIDANCE_SMGR: closing session for UUID 'a0be536d-0e6f-48b8-b4e6-7d834a6a65b9' with name 'v++_compile_FSM_multiplicator'
+01/21/26 11:53:55: SYSTEM_DIAGRAM: closing session for UUID 'a0be536d-0e6f-48b8-b4e6-7d834a6a65b9' with name 'v++_compile_FSM_multiplicator'
+01/21/26 11:53:55: STOP_SERVER received, server token: 096acc0d-ed85-4f8f-a77b-f403294f0ec9, passed token: 096acc0d-ed85-4f8f-a77b-f403294f0ec9
+01/21/26 11:53:55: Socket received request to stop server.
+01/21/26 11:53:55: Dispatch Server: do_await_stop
+01/21/26 11:53:55: SERVER: destructor for server bound to port 60900
+01/21/26 11:54:01: Running xcd server. This server was built by gradle.
+01/21/26 11:54:01: Server was asked to start on port: '60905'
+01/21/26 11:54:01: Server is using token UUID: 'd0ec3c8f-acdc-4ca6-97b4-cc0df4ccbadf'
+01/21/26 11:54:01: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 11:54:01: Attempting to start server on port '60905'
+01/21/26 11:54:01: Running Dispatch Server
+01/21/26 11:54:01: Version 2.2.0
+01/21/26 11:54:03: Dispatch Server: Accepted socket connection from client
+01/21/26 11:54:03: Starting Socket connection
+01/21/26 11:54:03: EXCHANGE_TOKEN received, server token: d0ec3c8f-acdc-4ca6-97b4-cc0df4ccbadf, passed token: d0ec3c8f-acdc-4ca6-97b4-cc0df4ccbadf
+01/21/26 11:54:03: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 11:54:03: SESSION_MGR: creating session with session uuid: '1832f1a8-f0c2-4359-a318-1db2a881d1b4' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:54:03: KERNEL_SVC: creating session with uuid: '1832f1a8-f0c2-4359-a318-1db2a881d1b4' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:54:03: GUIDANCE_SMGR: creating guidance session with uuid: '1832f1a8-f0c2-4359-a318-1db2a881d1b4' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:54:03: SYSTEM_DIAGRAM: creating session with uuid: '1832f1a8-f0c2-4359-a318-1db2a881d1b4' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:54:06: Dispatch Server: Accepted socket connection from client
+01/21/26 11:54:06: Starting Socket connection
+01/21/26 11:54:34: SESSION_MGR: closing session for UUID '1832f1a8-f0c2-4359-a318-1db2a881d1b4' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:54:34: KERNEL_SVC: closing session for UUID '1832f1a8-f0c2-4359-a318-1db2a881d1b4' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:54:34: GUIDANCE_SMGR: closing session for UUID '1832f1a8-f0c2-4359-a318-1db2a881d1b4' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:54:34: SYSTEM_DIAGRAM: closing session for UUID '1832f1a8-f0c2-4359-a318-1db2a881d1b4' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 11:54:34: STOP_SERVER received, server token: d0ec3c8f-acdc-4ca6-97b4-cc0df4ccbadf, passed token: d0ec3c8f-acdc-4ca6-97b4-cc0df4ccbadf
+01/21/26 11:54:34: Socket received request to stop server.
+01/21/26 11:54:34: Dispatch Server: do_await_stop
+01/21/26 11:54:34: SERVER: destructor for server bound to port 60905
+01/21/26 14:42:08: Running xcd server. This server was built by gradle.
+01/21/26 14:42:08: Server was asked to start on port: '56996'
+01/21/26 14:42:08: Server is using token UUID: '27cf200b-925c-4376-9011-fe8780058382'
+01/21/26 14:42:08: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 14:42:08: Attempting to start server on port '56996'
+01/21/26 14:42:08: Running Dispatch Server
+01/21/26 14:42:08: Version 2.2.0
+01/21/26 14:42:10: Dispatch Server: Accepted socket connection from client
+01/21/26 14:42:10: Starting Socket connection
+01/21/26 14:42:10: EXCHANGE_TOKEN received, server token: 27cf200b-925c-4376-9011-fe8780058382, passed token: 27cf200b-925c-4376-9011-fe8780058382
+01/21/26 14:42:10: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 14:42:10: SESSION_MGR: creating session with session uuid: '2e95d39a-7af9-4fe5-97e7-1200d01302c5' and name 'v++_compile_FSM_multiplicator'
+01/21/26 14:42:10: KERNEL_SVC: creating session with uuid: '2e95d39a-7af9-4fe5-97e7-1200d01302c5' and name 'v++_compile_FSM_multiplicator'
+01/21/26 14:42:10: GUIDANCE_SMGR: creating guidance session with uuid: '2e95d39a-7af9-4fe5-97e7-1200d01302c5' and name 'v++_compile_FSM_multiplicator'
+01/21/26 14:42:10: SYSTEM_DIAGRAM: creating session with uuid: '2e95d39a-7af9-4fe5-97e7-1200d01302c5' and name 'v++_compile_FSM_multiplicator'
+01/21/26 14:42:13: Dispatch Server: Accepted socket connection from client
+01/21/26 14:42:13: Starting Socket connection
+01/21/26 14:42:45: SESSION_MGR: closing session for UUID '2e95d39a-7af9-4fe5-97e7-1200d01302c5' with name 'v++_compile_FSM_multiplicator'
+01/21/26 14:42:45: KERNEL_SVC: closing session for UUID '2e95d39a-7af9-4fe5-97e7-1200d01302c5' with name 'v++_compile_FSM_multiplicator'
+01/21/26 14:42:45: GUIDANCE_SMGR: closing session for UUID '2e95d39a-7af9-4fe5-97e7-1200d01302c5' with name 'v++_compile_FSM_multiplicator'
+01/21/26 14:42:45: SYSTEM_DIAGRAM: closing session for UUID '2e95d39a-7af9-4fe5-97e7-1200d01302c5' with name 'v++_compile_FSM_multiplicator'
+01/21/26 14:42:45: STOP_SERVER received, server token: 27cf200b-925c-4376-9011-fe8780058382, passed token: 27cf200b-925c-4376-9011-fe8780058382
+01/21/26 14:42:45: Socket received request to stop server.
+01/21/26 14:42:45: Dispatch Server: do_await_stop
+01/21/26 14:42:45: SERVER: destructor for server bound to port 56996
+01/21/26 15:48:43: Running xcd server. This server was built by gradle.
+01/21/26 15:48:43: Server was asked to start on port: '53209'
+01/21/26 15:48:43: Server is using token UUID: 'c0299ed9-555e-4750-aad2-9618d7424724'
+01/21/26 15:48:43: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 15:48:43: Attempting to start server on port '53209'
+01/21/26 15:48:43: Running Dispatch Server
+01/21/26 15:48:43: Version 2.2.0
+01/21/26 15:48:45: Dispatch Server: Accepted socket connection from client
+01/21/26 15:48:45: Starting Socket connection
+01/21/26 15:48:45: EXCHANGE_TOKEN received, server token: c0299ed9-555e-4750-aad2-9618d7424724, passed token: c0299ed9-555e-4750-aad2-9618d7424724
+01/21/26 15:48:45: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 15:48:45: SESSION_MGR: creating session with session uuid: 'ea1948be-dacb-47f4-b147-1b7233b121ca' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:48:45: KERNEL_SVC: creating session with uuid: 'ea1948be-dacb-47f4-b147-1b7233b121ca' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:48:45: GUIDANCE_SMGR: creating guidance session with uuid: 'ea1948be-dacb-47f4-b147-1b7233b121ca' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:48:45: SYSTEM_DIAGRAM: creating session with uuid: 'ea1948be-dacb-47f4-b147-1b7233b121ca' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:48:48: Dispatch Server: Accepted socket connection from client
+01/21/26 15:48:48: Starting Socket connection
+01/21/26 15:48:55: SESSION_MGR: closing session for UUID 'ea1948be-dacb-47f4-b147-1b7233b121ca' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:48:55: KERNEL_SVC: closing session for UUID 'ea1948be-dacb-47f4-b147-1b7233b121ca' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:48:55: GUIDANCE_SMGR: closing session for UUID 'ea1948be-dacb-47f4-b147-1b7233b121ca' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:48:55: SYSTEM_DIAGRAM: closing session for UUID 'ea1948be-dacb-47f4-b147-1b7233b121ca' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:48:55: STOP_SERVER received, server token: c0299ed9-555e-4750-aad2-9618d7424724, passed token: c0299ed9-555e-4750-aad2-9618d7424724
+01/21/26 15:48:55: Socket received request to stop server.
+01/21/26 15:48:55: Dispatch Server: do_await_stop
+01/21/26 15:48:55: SERVER: destructor for server bound to port 53209
+01/21/26 15:50:14: Running xcd server. This server was built by gradle.
+01/21/26 15:50:14: Server was asked to start on port: '60255'
+01/21/26 15:50:14: Server is using token UUID: '449a76fb-10ec-46c6-834f-f5ede46fd18c'
+01/21/26 15:50:14: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 15:50:14: Attempting to start server on port '60255'
+01/21/26 15:50:14: Running Dispatch Server
+01/21/26 15:50:14: Version 2.2.0
+01/21/26 15:50:16: Dispatch Server: Accepted socket connection from client
+01/21/26 15:50:16: Starting Socket connection
+01/21/26 15:50:16: EXCHANGE_TOKEN received, server token: 449a76fb-10ec-46c6-834f-f5ede46fd18c, passed token: 449a76fb-10ec-46c6-834f-f5ede46fd18c
+01/21/26 15:50:17: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 15:50:17: SESSION_MGR: creating session with session uuid: 'c8ee4f11-ac22-424d-9e9a-a37058c1c8ca' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:50:17: KERNEL_SVC: creating session with uuid: 'c8ee4f11-ac22-424d-9e9a-a37058c1c8ca' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:50:17: GUIDANCE_SMGR: creating guidance session with uuid: 'c8ee4f11-ac22-424d-9e9a-a37058c1c8ca' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:50:17: SYSTEM_DIAGRAM: creating session with uuid: 'c8ee4f11-ac22-424d-9e9a-a37058c1c8ca' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:50:20: Dispatch Server: Accepted socket connection from client
+01/21/26 15:50:20: Starting Socket connection
+01/21/26 15:50:20: SESSION_MGR: closing session for UUID 'c8ee4f11-ac22-424d-9e9a-a37058c1c8ca' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:50:20: KERNEL_SVC: closing session for UUID 'c8ee4f11-ac22-424d-9e9a-a37058c1c8ca' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:50:20: GUIDANCE_SMGR: closing session for UUID 'c8ee4f11-ac22-424d-9e9a-a37058c1c8ca' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:50:20: SYSTEM_DIAGRAM: closing session for UUID 'c8ee4f11-ac22-424d-9e9a-a37058c1c8ca' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:50:20: STOP_SERVER received, server token: 449a76fb-10ec-46c6-834f-f5ede46fd18c, passed token: 449a76fb-10ec-46c6-834f-f5ede46fd18c
+01/21/26 15:50:20: Socket received request to stop server.
+01/21/26 15:50:20: Dispatch Server: do_await_stop
+01/21/26 15:50:20: SERVER: destructor for server bound to port 60255
+01/21/26 15:50:27: Running xcd server. This server was built by gradle.
+01/21/26 15:50:27: Server was asked to start on port: '60258'
+01/21/26 15:50:27: Server is using token UUID: '53d0d544-c425-48ff-96d2-3b9c42ab2c8f'
+01/21/26 15:50:27: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 15:50:27: Attempting to start server on port '60258'
+01/21/26 15:50:27: Running Dispatch Server
+01/21/26 15:50:27: Version 2.2.0
+01/21/26 15:50:28: Dispatch Server: Accepted socket connection from client
+01/21/26 15:50:28: Starting Socket connection
+01/21/26 15:50:28: EXCHANGE_TOKEN received, server token: 53d0d544-c425-48ff-96d2-3b9c42ab2c8f, passed token: 53d0d544-c425-48ff-96d2-3b9c42ab2c8f
+01/21/26 15:50:29: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 15:50:29: SESSION_MGR: creating session with session uuid: 'c7838e33-c3ef-4135-b8dd-87c003ee5bd2' and name 'v++_compile_FSM_multiplicator'
+01/21/26 15:50:29: KERNEL_SVC: creating session with uuid: 'c7838e33-c3ef-4135-b8dd-87c003ee5bd2' and name 'v++_compile_FSM_multiplicator'
+01/21/26 15:50:29: GUIDANCE_SMGR: creating guidance session with uuid: 'c7838e33-c3ef-4135-b8dd-87c003ee5bd2' and name 'v++_compile_FSM_multiplicator'
+01/21/26 15:50:29: SYSTEM_DIAGRAM: creating session with uuid: 'c7838e33-c3ef-4135-b8dd-87c003ee5bd2' and name 'v++_compile_FSM_multiplicator'
+01/21/26 15:50:32: Dispatch Server: Accepted socket connection from client
+01/21/26 15:50:32: Starting Socket connection
+01/21/26 15:51:02: SESSION_MGR: closing session for UUID 'c7838e33-c3ef-4135-b8dd-87c003ee5bd2' with name 'v++_compile_FSM_multiplicator'
+01/21/26 15:51:02: KERNEL_SVC: closing session for UUID 'c7838e33-c3ef-4135-b8dd-87c003ee5bd2' with name 'v++_compile_FSM_multiplicator'
+01/21/26 15:51:02: GUIDANCE_SMGR: closing session for UUID 'c7838e33-c3ef-4135-b8dd-87c003ee5bd2' with name 'v++_compile_FSM_multiplicator'
+01/21/26 15:51:02: SYSTEM_DIAGRAM: closing session for UUID 'c7838e33-c3ef-4135-b8dd-87c003ee5bd2' with name 'v++_compile_FSM_multiplicator'
+01/21/26 15:51:02: STOP_SERVER received, server token: 53d0d544-c425-48ff-96d2-3b9c42ab2c8f, passed token: 53d0d544-c425-48ff-96d2-3b9c42ab2c8f
+01/21/26 15:51:02: Socket received request to stop server.
+01/21/26 15:51:02: Dispatch Server: do_await_stop
+01/21/26 15:51:02: SERVER: destructor for server bound to port 60258
+01/21/26 15:52:01: Running xcd server. This server was built by gradle.
+01/21/26 15:52:01: Server was asked to start on port: '60267'
+01/21/26 15:52:01: Server is using token UUID: '18f33d4e-2dda-4578-bde0-b024328d47ee'
+01/21/26 15:52:01: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 15:52:01: Attempting to start server on port '60267'
+01/21/26 15:52:01: Running Dispatch Server
+01/21/26 15:52:01: Version 2.2.0
+01/21/26 15:52:03: Dispatch Server: Accepted socket connection from client
+01/21/26 15:52:03: Starting Socket connection
+01/21/26 15:52:03: EXCHANGE_TOKEN received, server token: 18f33d4e-2dda-4578-bde0-b024328d47ee, passed token: 18f33d4e-2dda-4578-bde0-b024328d47ee
+01/21/26 15:52:03: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 15:52:03: SESSION_MGR: creating session with session uuid: '7eff1c23-85fc-4036-a959-9e6cb0c7dd98' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:52:03: KERNEL_SVC: creating session with uuid: '7eff1c23-85fc-4036-a959-9e6cb0c7dd98' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:52:03: GUIDANCE_SMGR: creating guidance session with uuid: '7eff1c23-85fc-4036-a959-9e6cb0c7dd98' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:52:03: SYSTEM_DIAGRAM: creating session with uuid: '7eff1c23-85fc-4036-a959-9e6cb0c7dd98' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:52:06: Dispatch Server: Accepted socket connection from client
+01/21/26 15:52:06: Starting Socket connection
+01/21/26 15:52:38: SESSION_MGR: closing session for UUID '7eff1c23-85fc-4036-a959-9e6cb0c7dd98' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:52:38: KERNEL_SVC: closing session for UUID '7eff1c23-85fc-4036-a959-9e6cb0c7dd98' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:52:38: GUIDANCE_SMGR: closing session for UUID '7eff1c23-85fc-4036-a959-9e6cb0c7dd98' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:52:38: SYSTEM_DIAGRAM: closing session for UUID '7eff1c23-85fc-4036-a959-9e6cb0c7dd98' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:52:38: STOP_SERVER received, server token: 18f33d4e-2dda-4578-bde0-b024328d47ee, passed token: 18f33d4e-2dda-4578-bde0-b024328d47ee
+01/21/26 15:52:38: Socket received request to stop server.
+01/21/26 15:52:38: Dispatch Server: do_await_stop
+01/21/26 15:52:38: SERVER: destructor for server bound to port 60267
+01/21/26 15:53:46: Running xcd server. This server was built by gradle.
+01/21/26 15:53:46: Server was asked to start on port: '58256'
+01/21/26 15:53:46: Server is using token UUID: '0ba526a7-55a8-4cd4-8b35-7a4645f6e7ff'
+01/21/26 15:53:46: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/21/26 15:53:46: Attempting to start server on port '58256'
+01/21/26 15:53:46: Running Dispatch Server
+01/21/26 15:53:46: Version 2.2.0
+01/21/26 15:53:48: Dispatch Server: Accepted socket connection from client
+01/21/26 15:53:48: Starting Socket connection
+01/21/26 15:53:48: EXCHANGE_TOKEN received, server token: 0ba526a7-55a8-4cd4-8b35-7a4645f6e7ff, passed token: 0ba526a7-55a8-4cd4-8b35-7a4645f6e7ff
+01/21/26 15:53:48: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/21/26 15:53:48: SESSION_MGR: creating session with session uuid: '9fd8cca4-e7c3-4325-87b2-b612e14d10e1' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:53:48: KERNEL_SVC: creating session with uuid: '9fd8cca4-e7c3-4325-87b2-b612e14d10e1' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:53:48: GUIDANCE_SMGR: creating guidance session with uuid: '9fd8cca4-e7c3-4325-87b2-b612e14d10e1' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:53:48: SYSTEM_DIAGRAM: creating session with uuid: '9fd8cca4-e7c3-4325-87b2-b612e14d10e1' and name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:53:51: Dispatch Server: Accepted socket connection from client
+01/21/26 15:53:51: Starting Socket connection
+01/21/26 15:54:04: SESSION_MGR: closing session for UUID '9fd8cca4-e7c3-4325-87b2-b612e14d10e1' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:54:04: KERNEL_SVC: closing session for UUID '9fd8cca4-e7c3-4325-87b2-b612e14d10e1' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:54:04: GUIDANCE_SMGR: closing session for UUID '9fd8cca4-e7c3-4325-87b2-b612e14d10e1' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:54:04: SYSTEM_DIAGRAM: closing session for UUID '9fd8cca4-e7c3-4325-87b2-b612e14d10e1' with name 'vitis-run_compile_FSM_multiplicator'
+01/21/26 15:54:04: STOP_SERVER received, server token: 0ba526a7-55a8-4cd4-8b35-7a4645f6e7ff, passed token: 0ba526a7-55a8-4cd4-8b35-7a4645f6e7ff
+01/21/26 15:54:04: Socket received request to stop server.
+01/21/26 15:54:04: Dispatch Server: do_await_stop
+01/21/26 15:54:04: SERVER: destructor for server bound to port 58256
