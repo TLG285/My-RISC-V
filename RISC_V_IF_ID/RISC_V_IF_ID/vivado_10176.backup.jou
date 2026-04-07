@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Dec  3 14:25:13 2025
+# Process ID         : 10176
+# Current directory  : W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent8660 W:\An3_S1\APM\Lucrarea 3 de laborator\Lucrarea 2 de laborator-20251203\RISC_V_IF_ID\RISC_V_IF_ID\RISC_V_IF_ID.xpr
+# Log file           : W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/vivado.log
+# Journal file       : W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID\vivado.jou
+# Running On         : LAPTOP-9OB8N6UA
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 22631
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-1260P
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16785 MB
+# Swap memory        : 11274 MB
+# Total Virtual      : 28060 MB
+# Available Virtual  : 19916 MB
+#-----------------------------------------------------------
+start_gui
+open_project {W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/RISC_V_IF_ID.xpr}
+update_compile_order -fileset sources_1
+close [ open {W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/RISC_V_IF_ID.srcs/sources_1/new/ALUcontrol.v} w ]
+add_files {{W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/RISC_V_IF_ID.srcs/sources_1/new/ALUcontrol.v}}
+update_compile_order -fileset sources_1
+close [ open {W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/RISC_V_IF_ID.srcs/sources_1/new/ALU.v} w ]
+add_files {{W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/RISC_V_IF_ID.srcs/sources_1/new/ALU.v}}
+update_compile_order -fileset sources_1

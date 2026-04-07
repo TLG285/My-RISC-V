@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed Dec 10 15:06:39 2025
+# Process ID         : 2084
+# Current directory  : W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent16308 W:\An3_S1\APM\Lucrarea 3 de laborator\Lucrarea 2 de laborator-20251203\RISC_V_IF_ID\RISC_V_IF_ID\RISC_V_IF_ID.xpr
+# Log file           : W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/vivado.log
+# Journal file       : W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID\vivado.jou
+# Running On         : LAPTOP-9OB8N6UA
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 22631
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-1260P
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16785 MB
+# Swap memory        : 11274 MB
+# Total Virtual      : 28060 MB
+# Available Virtual  : 11785 MB
+#-----------------------------------------------------------
+start_gui
+open_project {W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/RISC_V_IF_ID.xpr}
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID'
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'W:/An3_S1/APM/Lucrarea 3 de laborator/Lucrarea 2 de laborator-20251203/RISC_V_IF_ID/RISC_V_IF_ID/RISC_V_IF_ID.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 10 19:35:48 2025...
